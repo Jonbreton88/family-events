@@ -63,7 +63,7 @@ for (const src of sources) {
             url: ev.url || src.page,
             family,
             free: FREE.test(blob) || !!src.usuallyFree,
-            source: { id: src.id, name: src.name, kind: src.kind, page: src.page },
+            source: { id: src.id, name: src.name, kind: src.kind, type: src.type || "other", page: src.page },
             lastChecked: new Date(now).toISOString(),
           });
           count++;
