@@ -75,5 +75,1042 @@
     "kind": "official",
     "usuallyFree": false,
     "familyOnly": false
+  },
+  {
+    "id": "allendale-library",
+    "name": "Allendale's Lee Memorial Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10268",
+    "libcalIds": [
+      10268
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10268"
+    ],
+    "town": "Allendale",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "bergenfield-library",
+    "name": "Bergenfield Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10269",
+    "libcalIds": [
+      10269
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10269"
+    ],
+    "town": "Bergenfield",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "bloomfield-library",
+    "name": "Bloomfield Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10270",
+    "libcalIds": [
+      10270
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10270"
+    ],
+    "town": "Bloomfield",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "bogota-library",
+    "name": "Bogota Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10271",
+    "libcalIds": [
+      10271
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10271"
+    ],
+    "town": "Bogota",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "cliffside-park-library",
+    "name": "Cliffside Park Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10273",
+    "libcalIds": [
+      10273
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10273"
+    ],
+    "town": "Cliffside Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "closter-library",
+    "name": "Closter Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10105",
+    "libcalIds": [
+      10105
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10105"
+    ],
+    "town": "Closter",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "cresskill-library",
+    "name": "Cresskill Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10274",
+    "libcalIds": [
+      10274
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10274"
+    ],
+    "town": "Cresskill",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "demarest-library",
+    "name": "Demarest Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10275",
+    "libcalIds": [
+      10275
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10275"
+    ],
+    "town": "Demarest",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "dixon-homestead-library",
+    "name": "Dixon Homestead Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10276",
+    "libcalIds": [
+      10276
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10276"
+    ],
+    "town": "Dixon Homestead",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "east-rutherford-library",
+    "name": "East Rutherford Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10106",
+    "libcalIds": [
+      10106
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10106"
+    ],
+    "town": "East Rutherford",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "elmwood-park-library",
+    "name": "Elmwood Park - Richard A. Mola Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10278",
+    "libcalIds": [
+      10278
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10278"
+    ],
+    "town": "Elmwood Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "emerson-library",
+    "name": "Emerson Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10279",
+    "libcalIds": [
+      10279
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10279"
+    ],
+    "town": "Emerson",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "englewood-library",
+    "name": "Englewood Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10280",
+    "libcalIds": [
+      10280
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10280"
+    ],
+    "town": "Englewood",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "fair-lawn-library",
+    "name": "Fair Lawn's Maurice M. Pine Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10281",
+    "libcalIds": [
+      10281
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10281"
+    ],
+    "town": "Fair Lawn",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "franklin-lakes-library",
+    "name": "Franklin Lakes Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10284",
+    "libcalIds": [
+      10284
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10284"
+    ],
+    "town": "Franklin Lakes",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "glen-ridge-library",
+    "name": "Glen Ridge Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10286",
+    "libcalIds": [
+      10286
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10286"
+    ],
+    "town": "Glen Ridge",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "glen-rock-library",
+    "name": "Glen Rock Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=9536",
+    "libcalIds": [
+      9536
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9536"
+    ],
+    "town": "Glen Rock",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "hackensack-library",
+    "name": "Hackensack's Johnson Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10288",
+    "libcalIds": [
+      10288
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10288"
+    ],
+    "town": "Hackensack",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "harrington-park-library",
+    "name": "Harrington Park Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10289",
+    "libcalIds": [
+      10289
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10289"
+    ],
+    "town": "Harrington Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "hasbrouck-heights-library",
+    "name": "Hasbrouck Heights, Free Public Library of",
+    "page": "https://bccls.libcal.com/calendar?cid=10290",
+    "libcalIds": [
+      10290
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10290"
+    ],
+    "town": "Hasbrouck Heights",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "haworth-library",
+    "name": "Haworth Municipal Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10291",
+    "libcalIds": [
+      10291
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10291"
+    ],
+    "town": "Haworth",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "hawthorne-library",
+    "name": "Hawthorne Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=9534",
+    "libcalIds": [
+      9534
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9534"
+    ],
+    "town": "Hawthorne",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "hillsdale-library",
+    "name": "Hillsdale Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10292",
+    "libcalIds": [
+      10292
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10292"
+    ],
+    "town": "Hillsdale",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "ho-ho-kus-library",
+    "name": "Ho-Ho-Kus's Worth-Pinkham Memorial Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10294",
+    "libcalIds": [
+      10294
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10294"
+    ],
+    "town": "Ho-Ho-Kus",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "leonia-library",
+    "name": "Leonia Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=9533",
+    "libcalIds": [
+      9533
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9533"
+    ],
+    "town": "Leonia",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "lodi-library",
+    "name": "Lodi Memorial Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10298",
+    "libcalIds": [
+      10298
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10298"
+    ],
+    "town": "Lodi",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "lyndhurst-library",
+    "name": "Lyndhurst Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10299",
+    "libcalIds": [
+      10299
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10299"
+    ],
+    "town": "Lyndhurst",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "maywood-library",
+    "name": "Maywood Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10303",
+    "libcalIds": [
+      10303
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10303"
+    ],
+    "town": "Maywood",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "montclair-library",
+    "name": "Montclair Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10306",
+    "libcalIds": [
+      10306
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10306"
+    ],
+    "town": "Montclair",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "montvale-library",
+    "name": "Montvale Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10308",
+    "libcalIds": [
+      10308
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10308"
+    ],
+    "town": "Montvale",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "new-milford-library",
+    "name": "New Milford Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10309",
+    "libcalIds": [
+      10309
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10309"
+    ],
+    "town": "New Milford",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "northvale-library",
+    "name": "Northvale Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10313",
+    "libcalIds": [
+      10313
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10313"
+    ],
+    "town": "Northvale",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "nutley-library",
+    "name": "Nutley Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10315",
+    "libcalIds": [
+      10315
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10315"
+    ],
+    "town": "Nutley",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "oakland-library",
+    "name": "Oakland Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10316",
+    "libcalIds": [
+      10316
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10316"
+    ],
+    "town": "Oakland",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "old-tappan-library",
+    "name": "Old Tappan Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10317",
+    "libcalIds": [
+      10317
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10317"
+    ],
+    "town": "Old Tappan",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "oradell-library",
+    "name": "Oradell Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10318",
+    "libcalIds": [
+      10318
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10318"
+    ],
+    "town": "Oradell",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "palisades-park-library",
+    "name": "Palisades Park Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10319",
+    "libcalIds": [
+      10319
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10319"
+    ],
+    "town": "Palisades Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "paramus-library",
+    "name": "Paramus Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10320",
+    "libcalIds": [
+      10320
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10320"
+    ],
+    "town": "Paramus",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "park-ridge-library",
+    "name": "Park Ridge Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10322",
+    "libcalIds": [
+      10322
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10322"
+    ],
+    "town": "Park Ridge",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "ramsey-library",
+    "name": "Ramsey Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10323",
+    "libcalIds": [
+      10323
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10323"
+    ],
+    "town": "Ramsey",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "ridgefield-park-library",
+    "name": "Ridgefield Park Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10325",
+    "libcalIds": [
+      10325
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10325"
+    ],
+    "town": "Ridgefield Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "ridgefield-library",
+    "name": "Ridgefield Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10324",
+    "libcalIds": [
+      10324
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10324"
+    ],
+    "town": "Ridgefield",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "river-edge-library",
+    "name": "River Edge Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10327",
+    "libcalIds": [
+      10327
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10327"
+    ],
+    "town": "River Edge",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "river-vale-library",
+    "name": "River Vale Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10328",
+    "libcalIds": [
+      10328
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10328"
+    ],
+    "town": "River Vale",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "rochelle-park-library",
+    "name": "Rochelle Park Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10329",
+    "libcalIds": [
+      10329
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10329"
+    ],
+    "town": "Rochelle Park",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "roseland-library",
+    "name": "Roseland Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10330",
+    "libcalIds": [
+      10330
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10330"
+    ],
+    "town": "Roseland",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "rutherford-library",
+    "name": "Rutherford Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10331",
+    "libcalIds": [
+      10331
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10331"
+    ],
+    "town": "Rutherford",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "saddle-brook-library",
+    "name": "Saddle Brook Free Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10332",
+    "libcalIds": [
+      10332
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10332"
+    ],
+    "town": "Saddle Brook",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "secaucus-library",
+    "name": "Secaucus Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10333",
+    "libcalIds": [
+      10333
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10333"
+    ],
+    "town": "Secaucus",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "south-orange-library",
+    "name": "South Orange Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=19324",
+    "libcalIds": [
+      19324
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=19324"
+    ],
+    "town": "South Orange",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "teaneck-library",
+    "name": "Teaneck Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10334",
+    "libcalIds": [
+      10334
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10334"
+    ],
+    "town": "Teaneck",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "tenafly-library",
+    "name": "Tenafly Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=9537",
+    "libcalIds": [
+      9537
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9537"
+    ],
+    "town": "Tenafly",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "upper-saddle-river-library",
+    "name": "Upper Saddle River Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10335",
+    "libcalIds": [
+      10335
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10335"
+    ],
+    "town": "Upper Saddle River",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "waldwick-library",
+    "name": "Waldwick Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10336",
+    "libcalIds": [
+      10336
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10336"
+    ],
+    "town": "Waldwick",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "wallington-library",
+    "name": "Wallington Veterans Memorial Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10337",
+    "libcalIds": [
+      10337
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10337"
+    ],
+    "town": "Wallington",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "washington-township-library",
+    "name": "Washington Township Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10338",
+    "libcalIds": [
+      10338
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10338"
+    ],
+    "town": "Washington Township",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "west-caldwell-library",
+    "name": "West Caldwell Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10340",
+    "libcalIds": [
+      10340
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10340"
+    ],
+    "town": "West Caldwell",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "west-orange-library",
+    "name": "West Orange Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10341",
+    "libcalIds": [
+      10341
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10341"
+    ],
+    "town": "West Orange",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "westwood-library",
+    "name": "Westwood Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10342",
+    "libcalIds": [
+      10342
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10342"
+    ],
+    "town": "Westwood",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "wood-ridge-library",
+    "name": "Wood-Ridge Memorial Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10343",
+    "libcalIds": [
+      10343
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10343"
+    ],
+    "town": "Wood-Ridge",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "wyckoff-library",
+    "name": "Wyckoff Public Library",
+    "page": "https://bccls.libcal.com/calendar?cid=10344",
+    "libcalIds": [
+      10344
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10344"
+    ],
+    "town": "Wyckoff",
+    "county": "",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
   }
 ]
