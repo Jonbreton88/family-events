@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T10:51:53.916Z",
+  "generated": "2026-12-05T14:04:18.003Z",
   "report": [
     {
       "source": "garfield-library",
@@ -38,8 +38,8 @@
     },
     {
       "source": "bloomfield-library",
-      "status": "ok, 1 of 1 feed(s) failed",
-      "events": 0
+      "status": "ok",
+      "events": 8
     },
     {
       "source": "bogota-library",
