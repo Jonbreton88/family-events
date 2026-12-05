@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:13:04.046Z",
+  "generated": "2026-12-05T15:40:44.199Z",
   "report": [
     {
       "source": "garfield-library",
@@ -28,8 +28,8 @@
     },
     {
       "source": "allendale-library",
-      "status": "ok, 1 of 1 feed(s) failed",
-      "events": 0
+      "status": "ok",
+      "events": 9
     },
     {
       "source": "bergenfield-library",
@@ -114,7 +114,7 @@
     {
       "source": "hackensack-library",
       "status": "ok",
-      "events": 50
+      "events": 51
     },
     {
       "source": "harrington-park-library",
@@ -169,7 +169,7 @@
     {
       "source": "montclair-library",
       "status": "ok",
-      "events": 62
+      "events": 64
     },
     {
       "source": "montvale-library",
@@ -244,7 +244,7 @@
     {
       "source": "river-vale-library",
       "status": "ok",
-      "events": 16
+      "events": 17
     },
     {
       "source": "rochelle-park-library",
@@ -279,12 +279,12 @@
     {
       "source": "teaneck-library",
       "status": "ok",
-      "events": 19
+      "events": 20
     },
     {
       "source": "tenafly-library",
       "status": "ok",
-      "events": 33
+      "events": 34
     },
     {
       "source": "upper-saddle-river-library",
@@ -319,7 +319,7 @@
     {
       "source": "westwood-library",
       "status": "ok",
-      "events": 31
+      "events": 32
     },
     {
       "source": "wood-ridge-library",
