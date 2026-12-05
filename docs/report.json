@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:17:29.559Z",
+  "generated": "2026-12-05T10:51:53.916Z",
   "report": [
     {
       "source": "garfield-library",
@@ -38,8 +38,8 @@
     },
     {
       "source": "bloomfield-library",
-      "status": "ok",
-      "events": 8
+      "status": "ok, 1 of 1 feed(s) failed",
+      "events": 0
     },
     {
       "source": "bogota-library",
@@ -89,7 +89,7 @@
     {
       "source": "englewood-library",
       "status": "ok",
-      "events": 10
+      "events": 12
     },
     {
       "source": "fair-lawn-library",
@@ -114,7 +114,7 @@
     {
       "source": "hackensack-library",
       "status": "ok",
-      "events": 47
+      "events": 50
     },
     {
       "source": "harrington-park-library",
@@ -214,7 +214,7 @@
     {
       "source": "paramus-library",
       "status": "ok",
-      "events": 32
+      "events": 33
     },
     {
       "source": "park-ridge-library",
