@@ -57,7 +57,7 @@ for (const src of sources) {
             location: clean(ev.location) || src.name,
             town: src.town,
             county: src.county,
-            description: description.slice(0, 280),
+            description: description.slice(0, 1500),
             url: ev.url || src.page,
             family,
             free: FREE.test(blob) || !!src.usuallyFree,
