@@ -25,6 +25,7 @@ jobs:
       - name: Add Google event highlights
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SEARCH_DAYS: "Tue,Fri"
         run: node fetch-google-events.js
       - name: Save the new events list
         run: |
