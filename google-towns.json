@@ -1,0 +1,34 @@
+[
+  {
+    "town": "Garfield, NJ",
+    "county": "Bergen"
+  },
+  {
+    "town": "Hoboken, NJ",
+    "county": "Hudson"
+  },
+  {
+    "town": "Clifton, NJ",
+    "county": "Passaic"
+  },
+  {
+    "town": "Passaic, NJ",
+    "county": "Passaic"
+  },
+  {
+    "town": "Hackensack, NJ",
+    "county": "Bergen"
+  },
+  {
+    "town": "Lodi, NJ",
+    "county": "Bergen"
+  },
+  {
+    "town": "Elmwood Park, NJ",
+    "county": "Bergen"
+  },
+  {
+    "town": "Paterson, NJ",
+    "county": "Passaic"
+  }
+]
