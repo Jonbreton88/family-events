@@ -1,50 +1,42 @@
 [
   {
     "town": "Garfield, NJ",
-    "county": "Bergen",
-    "lat": 40.8815,
-    "lon": -74.1132
+    "county": "Bergen"
   },
   {
     "town": "Hoboken, NJ",
-    "county": "Hudson",
-    "lat": 40.7433,
-    "lon": -74.0324
+    "county": "Hudson"
   },
   {
     "town": "Clifton, NJ",
-    "county": "Passaic",
-    "lat": 40.8584,
-    "lon": -74.1638
+    "county": "Passaic"
   },
   {
     "town": "Passaic, NJ",
-    "county": "Passaic",
-    "lat": 41.0462,
-    "lon": -74.3178
+    "county": "Passaic"
   },
   {
     "town": "Hackensack, NJ",
-    "county": "Bergen",
-    "lat": 40.8871,
-    "lon": -74.0411
+    "county": "Bergen"
   },
   {
     "town": "Lodi, NJ",
-    "county": "Bergen",
-    "lat": 40.8823,
-    "lon": -74.0832
+    "county": "Bergen"
   },
   {
     "town": "Elmwood Park, NJ",
-    "county": "Bergen",
-    "lat": 40.9074,
-    "lon": -74.1184
+    "county": "Bergen"
   },
   {
     "town": "Paterson, NJ",
-    "county": "Passaic",
-    "lat": 40.9168,
-    "lon": -74.1718
+    "county": "Passaic"
+  },
+  {
+    "town": "Linden, NJ",
+    "county": "Union"
+  },
+  {
+    "town": "Elizabeth, NJ",
+    "county": "Union"
   }
 ]
