@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:04:18.003Z",
+  "generated": "2026-12-05T14:13:04.046Z",
   "report": [
     {
       "source": "garfield-library",
@@ -28,8 +28,8 @@
     },
     {
       "source": "allendale-library",
-      "status": "ok",
-      "events": 9
+      "status": "ok, 1 of 1 feed(s) failed",
+      "events": 0
     },
     {
       "source": "bergenfield-library",
