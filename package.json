@@ -1,0 +1,13 @@
+{
+  "name": "family-events",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Collects free family events from library, county and town calendar feeds once a day.",
+  "scripts": {
+    "find": "node find-feeds.js",
+    "fetch": "node fetch-events.js",
+    "test": "node test/run-test.js"
+  },
+  "engines": { "node": ">=20" }
+}

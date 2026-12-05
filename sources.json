@@ -1,0 +1,79 @@
+[
+  {
+    "id": "garfield-library",
+    "name": "Garfield Public Library (BCCLS)",
+    "page": "https://bccls.libcal.com/calendar/garfield",
+    "libcalIds": [
+      10285
+    ],
+    "urls": [
+      "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10285"
+    ],
+    "town": "Garfield",
+    "county": "Bergen",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "clifton-library",
+    "name": "Clifton Public Library",
+    "page": "https://cliftonpl.libcal.com/",
+    "libcalIds": [
+      21195
+    ],
+    "urls": [
+      "https://cliftonpl.libcal.com/ical_subscribe.php?src=p&cid=21195"
+    ],
+    "town": "Clifton",
+    "county": "Passaic",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "newark-library",
+    "name": "Newark Public Library",
+    "page": "https://npl.libcal.com/",
+    "libcalIds": [
+      17557
+    ],
+    "urls": [
+      "https://npl.libcal.com/ical_subscribe.php?src=p&cid=17557"
+    ],
+    "town": "Newark",
+    "county": "Essex",
+    "type": "library",
+    "kind": "official",
+    "usuallyFree": true,
+    "familyOnly": true
+  },
+  {
+    "id": "passaic-county",
+    "name": "See Passaic County",
+    "page": "https://seepassaiccounty.org/events/",
+    "urls": [
+      "https://seepassaiccounty.org/events/?ical=1"
+    ],
+    "town": "Passaic County",
+    "county": "Passaic",
+    "type": "county",
+    "kind": "official",
+    "usuallyFree": false,
+    "familyOnly": false
+  },
+  {
+    "id": "garfield-city",
+    "name": "City of Garfield calendar",
+    "page": "https://www.garfieldnj.org/calendar",
+    "urls": [],
+    "town": "Garfield",
+    "county": "Bergen",
+    "type": "town",
+    "kind": "official",
+    "usuallyFree": false,
+    "familyOnly": false
+  }
+]

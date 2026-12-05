@@ -1,0 +1,20 @@
+{
+  "generated": "2026-12-05T01:41:16.887Z",
+  "report": [
+    {
+      "source": "lib",
+      "status": "ok",
+      "events": 4
+    },
+    {
+      "source": "county",
+      "status": "ok",
+      "events": 1
+    },
+    {
+      "source": "nofeed",
+      "status": "no feed yet (run find-feeds.js, or this source needs the AI agent)",
+      "events": 0
+    }
+  ]
+}

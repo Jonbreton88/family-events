@@ -1,0 +1,117 @@
+{
+ "generated": "2026-12-05T01:41:16.887Z",
+ "daysAhead": 30,
+ "count": 5,
+ "events": [
+  {
+   "id": "lib-VG9kZGxlciBTdG9yeSBU",
+   "title": "Toddler Story Time",
+   "when": "Sat, Dec 5 · 10:30 AM–11:00 AM",
+   "start": "2026-12-05T15:30:00.000Z",
+   "end": "2026-12-05T16:00:00.000Z",
+   "allDay": false,
+   "location": "Test Library",
+   "town": "Garfield",
+   "county": "Bergen",
+   "description": "Songs and stories for ages 2-4 and their parents.",
+   "url": "https://example.org/lib",
+   "family": true,
+   "free": true,
+   "source": {
+    "id": "lib",
+    "name": "Test Library",
+    "kind": "official",
+    "page": "https://example.org/lib"
+   },
+   "lastChecked": "2026-12-05T01:41:16.887Z"
+  },
+  {
+   "id": "lib-TEVHTyBDbHVifDE3OTY1",
+   "title": "LEGO Club",
+   "when": "Sun, Dec 6 · 4:00 PM–5:00 PM",
+   "start": "2026-12-06T21:00:00.000Z",
+   "end": "2026-12-06T22:00:00.000Z",
+   "allDay": false,
+   "location": "Garfield Public Library, 500 Midland Ave",
+   "town": "Garfield",
+   "county": "Bergen",
+   "description": "Kids build, share and play. Free!",
+   "url": "https://example.org/lib",
+   "family": true,
+   "free": true,
+   "source": {
+    "id": "lib",
+    "name": "Test Library",
+    "kind": "official",
+    "page": "https://example.org/lib"
+   },
+   "lastChecked": "2026-12-05T01:41:16.887Z"
+  },
+  {
+   "id": "county-V2ludGVyIEZlc3RpdmFs",
+   "title": "Winter Festival",
+   "when": "Thu, Dec 10 · All day",
+   "start": "2026-12-10T05:00:00.000Z",
+   "end": "2026-12-11T05:00:00.000Z",
+   "allDay": true,
+   "location": "Test County",
+   "town": "Passaic County",
+   "county": "Passaic",
+   "description": "Free admission. Fun for all ages.",
+   "url": "https://example.org/festival",
+   "family": true,
+   "free": true,
+   "source": {
+    "id": "county",
+    "name": "Test County",
+    "kind": "official",
+    "page": "https://example.org/county"
+   },
+   "lastChecked": "2026-12-05T01:41:16.887Z"
+  },
+  {
+   "id": "lib-VG9kZGxlciBTdG9yeSBU",
+   "title": "Toddler Story Time",
+   "when": "Sat, Dec 19 · 10:30 AM–11:00 AM",
+   "start": "2026-12-19T15:30:00.000Z",
+   "end": "2026-12-19T16:00:00.000Z",
+   "allDay": false,
+   "location": "Test Library",
+   "town": "Garfield",
+   "county": "Bergen",
+   "description": "Songs and stories for ages 2-4 and their parents.",
+   "url": "https://example.org/lib",
+   "family": true,
+   "free": true,
+   "source": {
+    "id": "lib",
+    "name": "Test Library",
+    "kind": "official",
+    "page": "https://example.org/lib"
+   },
+   "lastChecked": "2026-12-05T01:41:16.887Z"
+  },
+  {
+   "id": "lib-VG9kZGxlciBTdG9yeSBU",
+   "title": "Toddler Story Time",
+   "when": "Sat, Dec 26 · 10:30 AM–11:00 AM",
+   "start": "2026-12-26T15:30:00.000Z",
+   "end": "2026-12-26T16:00:00.000Z",
+   "allDay": false,
+   "location": "Test Library",
+   "town": "Garfield",
+   "county": "Bergen",
+   "description": "Songs and stories for ages 2-4 and their parents.",
+   "url": "https://example.org/lib",
+   "family": true,
+   "free": true,
+   "source": {
+    "id": "lib",
+    "name": "Test Library",
+    "kind": "official",
+    "page": "https://example.org/lib"
+   },
+   "lastChecked": "2026-12-05T01:41:16.887Z"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family events feed</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ee,#17151c);--ink:light-dark(#2a2233,#f4eee6);--soft:light-dark(#6d6274,#b9afc0);--panel:light-dark(#fff,#221f2a);--line:light-dark(#eadfce,#38323f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}h1{margin:0 0 4px;font-size:28px}
+.sub{color:var(--soft);margin:0 0 16px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button{font:inherit;font-weight:700;min-height:40px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ev{background:var(--panel);border:2px solid var(--line);border-left:6px solid #9fd88a;border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.ev h2{margin:0;font-size:18px}.ev p{margin:4px 0 0}.soft{color:var(--soft);font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;background:var(--bg);margin-right:4px}
+table{border-collapse:collapse;width:100%;margin:8px 0 20px;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+</style>
+</head>
+<body>
+<main>
+<h1>Family events feed</h1>
+<p class="sub" id="meta">Loading…</p>
+<details><summary>What worked today</summary><table id="report"></table></details>
+<div class="row" id="filters">
+  <button data-f="all" aria-pressed="true">All</button>
+  <button data-f="family" aria-pressed="false">Family</button>
+  <button data-f="free" aria-pressed="false">Free</button>
+</div>
+<div id="list"></div>
+</main>
+<script>
+{
+let all=[],filter="all";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function draw(){
+  const shown=all.filter(e=>filter==="all"||e[filter]);
+  document.getElementById("list").innerHTML=shown.map(e=>`<article class="ev"><h2>${esc(e.title)}</h2><p><b>${esc(e.when)}</b></p><p class="soft">${esc(e.location)} · ${esc(e.source.name)}</p><p>${e.family?'<span class="tag">Family</span>':""}${e.free?'<span class="tag">Free</span>':""}<a href="${esc(e.url)}" target="_blank" rel="noopener">Open</a></p></article>`).join("")||"<p>No events match.</p>";
+}
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;document.querySelectorAll("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+Promise.all([fetch("events.json").then(r=>r.json()),fetch("report.json").then(r=>r.json())]).then(([ev,rep])=>{
+  all=ev.events;
+  document.getElementById("meta").textContent=`${ev.count} events in the next ${ev.daysAhead} days · updated ${new Date(ev.generated).toLocaleString()}`;
+  document.getElementById("report").innerHTML="<tr><th>Source</th><th>Status</th><th>Events</th></tr>"+rep.report.map(r=>`<tr><td>${esc(r.source)}</td><td>${esc(r.status)}</td><td>${r.events}</td></tr>`).join("");
+  draw();
+}).catch(()=>{document.getElementById("meta").textContent="No events yet. Run fetch-events.js first."});
+}
+</script>
+</body>
+</html>

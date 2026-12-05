@@ -1,0 +1,30 @@
+{
+  "generated": "2026-12-05T01:46:52.564Z",
+  "report": [
+    {
+      "source": "garfield-library",
+      "status": "ok",
+      "events": 22
+    },
+    {
+      "source": "clifton-library",
+      "status": "ok",
+      "events": 34
+    },
+    {
+      "source": "newark-library",
+      "status": "ok",
+      "events": 53
+    },
+    {
+      "source": "passaic-county",
+      "status": "ok",
+      "events": 7
+    },
+    {
+      "source": "garfield-city",
+      "status": "no feed yet (run find-feeds.js, or this source needs the AI agent)",
+      "events": 0
+    }
+  ]
+}
