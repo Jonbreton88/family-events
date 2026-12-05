@@ -18,10 +18,14 @@ jobs:
           node-version: 22
       - name: Read every calendar feed
         run: node fetch-events.js
+      - name: Add Google event highlights
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: node fetch-google-events.js
       - name: Save the new events list
         run: |
           git config user.name "events-bot"
           git config user.email "events-bot@users.noreply.github.com"
-          git add docs/events.json docs/report.json
+          git add docs/events.json docs/report.json docs/google-cache.json google-towns.json
           git diff --cached --quiet || git commit -m "Update events $(date -u +%F)"
           git push
