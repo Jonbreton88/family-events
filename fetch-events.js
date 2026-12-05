@@ -57,6 +57,8 @@ for (const src of sources) {
             location: clean(ev.location) || src.name,
             town: src.town,
             county: src.county,
+            lat: src.lat ?? null,
+            lon: src.lon ?? null,
             description: description.slice(0, 1500),
             url: ev.url || src.page,
             family,

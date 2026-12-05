@@ -14,7 +14,9 @@
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8807,
+    "lon": -74.1009
   },
   {
     "id": "clifton-library",
@@ -31,7 +33,9 @@
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8584,
+    "lon": -74.1638
   },
   {
     "id": "newark-library",
@@ -48,7 +52,9 @@
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.7446,
+    "lon": -74.1707
   },
   {
     "id": "passaic-county",
@@ -62,7 +68,9 @@
     "type": "county",
     "kind": "official",
     "usuallyFree": false,
-    "familyOnly": false
+    "familyOnly": false,
+    "lat": 41.0462,
+    "lon": -74.3178
   },
   {
     "id": "garfield-city",
@@ -74,7 +82,9 @@
     "type": "town",
     "kind": "official",
     "usuallyFree": false,
-    "familyOnly": false
+    "familyOnly": false,
+    "lat": 40.8815,
+    "lon": -74.1132
   },
   {
     "id": "allendale-library",
@@ -87,11 +97,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10268"
     ],
     "town": "Allendale",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0413,
+    "lon": -74.1291
   },
   {
     "id": "bergenfield-library",
@@ -104,11 +116,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10269"
     ],
     "town": "Bergenfield",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9234,
+    "lon": -73.9996
   },
   {
     "id": "bloomfield-library",
@@ -121,11 +135,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10270"
     ],
     "town": "Bloomfield",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.7966,
+    "lon": -74.1982
   },
   {
     "id": "bogota-library",
@@ -138,11 +154,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10271"
     ],
     "town": "Bogota",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8794,
+    "lon": -74.03
   },
   {
     "id": "cliffside-park-library",
@@ -155,11 +173,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10273"
     ],
     "town": "Cliffside Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8208,
+    "lon": -73.9887
   },
   {
     "id": "closter-library",
@@ -172,11 +192,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10105"
     ],
     "town": "Closter",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.974,
+    "lon": -73.9674
   },
   {
     "id": "cresskill-library",
@@ -189,11 +211,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10274"
     ],
     "town": "Cresskill",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.942,
+    "lon": -73.9603
   },
   {
     "id": "demarest-library",
@@ -206,11 +230,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10275"
     ],
     "town": "Demarest",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9577,
+    "lon": -73.9675
   },
   {
     "id": "dixon-homestead-library",
@@ -223,11 +249,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10276"
     ],
     "town": "Dixon Homestead",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9418,
+    "lon": -73.9937
   },
   {
     "id": "east-rutherford-library",
@@ -240,11 +268,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10106"
     ],
     "town": "East Rutherford",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8329,
+    "lon": -74.0985
   },
   {
     "id": "elmwood-park-library",
@@ -257,11 +287,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10278"
     ],
     "town": "Elmwood Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9074,
+    "lon": -74.1184
   },
   {
     "id": "emerson-library",
@@ -274,11 +306,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10279"
     ],
     "town": "Emerson",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9733,
+    "lon": -74.0262
   },
   {
     "id": "englewood-library",
@@ -291,11 +325,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10280"
     ],
     "town": "Englewood",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8939,
+    "lon": -73.9716
   },
   {
     "id": "fair-lawn-library",
@@ -308,11 +344,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10281"
     ],
     "town": "Fair Lawn",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9358,
+    "lon": -74.1175
   },
   {
     "id": "franklin-lakes-library",
@@ -325,11 +363,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10284"
     ],
     "town": "Franklin Lakes",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0187,
+    "lon": -74.1983
   },
   {
     "id": "glen-ridge-library",
@@ -342,11 +382,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10286"
     ],
     "town": "Glen Ridge",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8014,
+    "lon": -74.2038
   },
   {
     "id": "glen-rock-library",
@@ -359,11 +401,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9536"
     ],
     "town": "Glen Rock",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9627,
+    "lon": -74.1264
   },
   {
     "id": "hackensack-library",
@@ -376,11 +420,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10288"
     ],
     "town": "Hackensack",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8871,
+    "lon": -74.0411
   },
   {
     "id": "harrington-park-library",
@@ -393,11 +439,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10289"
     ],
     "town": "Harrington Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9872,
+    "lon": -73.9783
   },
   {
     "id": "hasbrouck-heights-library",
@@ -410,11 +458,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10290"
     ],
     "town": "Hasbrouck Heights",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8579,
+    "lon": -74.0817
   },
   {
     "id": "haworth-library",
@@ -427,11 +477,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10291"
     ],
     "town": "Haworth",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.96,
+    "lon": -73.9883
   },
   {
     "id": "hawthorne-library",
@@ -444,11 +496,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9534"
     ],
     "town": "Hawthorne",
-    "county": "",
+    "county": "Passaic",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9493,
+    "lon": -74.1538
   },
   {
     "id": "hillsdale-library",
@@ -461,11 +515,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10292"
     ],
     "town": "Hillsdale",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0026,
+    "lon": -74.0404
   },
   {
     "id": "ho-ho-kus-library",
@@ -478,11 +534,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10294"
     ],
     "town": "Ho-Ho-Kus",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9977,
+    "lon": -74.1103
   },
   {
     "id": "leonia-library",
@@ -495,11 +553,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9533"
     ],
     "town": "Leonia",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8627,
+    "lon": -73.9889
   },
   {
     "id": "lodi-library",
@@ -512,11 +572,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10298"
     ],
     "town": "Lodi",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8759,
+    "lon": -74.0883
   },
   {
     "id": "lyndhurst-library",
@@ -529,11 +591,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10299"
     ],
     "town": "Lyndhurst",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8126,
+    "lon": -74.1249
   },
   {
     "id": "maywood-library",
@@ -546,11 +610,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10303"
     ],
     "town": "Maywood",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9012,
+    "lon": -74.0633
   },
   {
     "id": "montclair-library",
@@ -563,11 +629,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10306"
     ],
     "town": "Montclair",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8117,
+    "lon": -74.2188
   },
   {
     "id": "montvale-library",
@@ -580,11 +648,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10308"
     ],
     "town": "Montvale",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0481,
+    "lon": -74.061
   },
   {
     "id": "new-milford-library",
@@ -597,11 +667,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10309"
     ],
     "town": "New Milford",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.92,
+    "lon": -74.0234
   },
   {
     "id": "northvale-library",
@@ -614,11 +686,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10313"
     ],
     "town": "Northvale",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0073,
+    "lon": -73.9519
   },
   {
     "id": "nutley-library",
@@ -631,11 +705,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10315"
     ],
     "town": "Nutley",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8223,
+    "lon": -74.1599
   },
   {
     "id": "oakland-library",
@@ -648,11 +724,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10316"
     ],
     "town": "Oakland",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0236,
+    "lon": -74.2448
   },
   {
     "id": "old-tappan-library",
@@ -665,11 +743,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10317"
     ],
     "town": "Old Tappan",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0107,
+    "lon": -73.9911
   },
   {
     "id": "oradell-library",
@@ -682,11 +762,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10318"
     ],
     "town": "Oradell",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9536,
+    "lon": -74.0321
   },
   {
     "id": "palisades-park-library",
@@ -699,11 +781,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10319"
     ],
     "town": "Palisades Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8482,
+    "lon": -73.9976
   },
   {
     "id": "paramus-library",
@@ -716,11 +800,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10320"
     ],
     "town": "Paramus",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9264,
+    "lon": -74.0606
   },
   {
     "id": "park-ridge-library",
@@ -733,11 +819,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10322"
     ],
     "town": "Park Ridge",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.036,
+    "lon": -74.0416
   },
   {
     "id": "ramsey-library",
@@ -750,11 +838,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10323"
     ],
     "town": "Ramsey",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.056,
+    "lon": -74.1467
   },
   {
     "id": "ridgefield-park-library",
@@ -767,11 +857,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10325"
     ],
     "town": "Ridgefield Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8543,
+    "lon": -74.0221
   },
   {
     "id": "ridgefield-library",
@@ -784,11 +876,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10324"
     ],
     "town": "Ridgefield",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8322,
+    "lon": -74.0053
   },
   {
     "id": "river-edge-library",
@@ -801,11 +895,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10327"
     ],
     "town": "River Edge",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9331,
+    "lon": -74.0385
   },
   {
     "id": "river-vale-library",
@@ -818,11 +914,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10328"
     ],
     "town": "River Vale",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9954,
+    "lon": -74.0121
   },
   {
     "id": "rochelle-park-library",
@@ -835,11 +933,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10329"
     ],
     "town": "Rochelle Park",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9122,
+    "lon": -74.0783
   },
   {
     "id": "roseland-library",
@@ -852,11 +952,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10330"
     ],
     "town": "Roseland",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8231,
+    "lon": -74.2914
   },
   {
     "id": "rutherford-library",
@@ -869,11 +971,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10331"
     ],
     "town": "Rutherford",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8268,
+    "lon": -74.1065
   },
   {
     "id": "saddle-brook-library",
@@ -886,11 +990,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10332"
     ],
     "town": "Saddle Brook",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.905,
+    "lon": -74.089
   },
   {
     "id": "secaucus-library",
@@ -903,11 +1009,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10333"
     ],
     "town": "Secaucus",
-    "county": "",
+    "county": "Hudson",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.794,
+    "lon": -74.0591
   },
   {
     "id": "south-orange-library",
@@ -920,11 +1028,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=19324"
     ],
     "town": "South Orange",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.747,
+    "lon": -74.2571
   },
   {
     "id": "teaneck-library",
@@ -937,11 +1047,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10334"
     ],
     "town": "Teaneck",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.886,
+    "lon": -74.0073
   },
   {
     "id": "tenafly-library",
@@ -954,11 +1066,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9537"
     ],
     "town": "Tenafly",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9265,
+    "lon": -73.9687
   },
   {
     "id": "upper-saddle-river-library",
@@ -971,11 +1085,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10335"
     ],
     "town": "Upper Saddle River",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0596,
+    "lon": -74.0941
   },
   {
     "id": "waldwick-library",
@@ -988,11 +1104,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10336"
     ],
     "town": "Waldwick",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0111,
+    "lon": -74.1176
   },
   {
     "id": "wallington-library",
@@ -1005,11 +1123,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10337"
     ],
     "town": "Wallington",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8532,
+    "lon": -74.1138
   },
   {
     "id": "washington-township-library",
@@ -1022,11 +1142,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10338"
     ],
     "town": "Washington Township",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9866,
+    "lon": -74.062
   },
   {
     "id": "west-caldwell-library",
@@ -1039,11 +1161,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10340"
     ],
     "town": "West Caldwell",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8507,
+    "lon": -74.2935
   },
   {
     "id": "west-orange-library",
@@ -1056,11 +1180,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10341"
     ],
     "town": "West Orange",
-    "county": "",
+    "county": "Essex",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.797,
+    "lon": -74.2545
   },
   {
     "id": "westwood-library",
@@ -1073,11 +1199,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10342"
     ],
     "town": "Westwood",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.9901,
+    "lon": -74.0341
   },
   {
     "id": "wood-ridge-library",
@@ -1090,11 +1218,13 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10343"
     ],
     "town": "Wood-Ridge",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 40.8484,
+    "lon": -74.0814
   },
   {
     "id": "wyckoff-library",
@@ -1107,10 +1237,12 @@
       "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10344"
     ],
     "town": "Wyckoff",
-    "county": "",
+    "county": "Bergen",
     "type": "library",
     "kind": "official",
     "usuallyFree": true,
-    "familyOnly": true
+    "familyOnly": true,
+    "lat": 41.0074,
+    "lon": -74.1664
   }
 ]
