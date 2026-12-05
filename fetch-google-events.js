@@ -11,7 +11,10 @@ import { friendlyWhen } from './ics.js';
 
 const KEY = process.env.SERPAPI_KEY || '';
 const EVERY_DAYS = Number(process.env.SEARCH_EVERY_DAYS || 2);
-const MAX_SEARCHES = Number(process.env.MAX_SEARCHES || 8); // per run, a safety cap
+const MAX_SEARCHES = Number(process.env.MAX_SEARCHES || 30); // per run, a safety cap
+// Optional: only search on certain weekdays (New York time), e.g. SEARCH_DAYS="Tue,Fri".
+// On other days, the saved Google events are simply re-added.
+const SEARCH_DAYS = (process.env.SEARCH_DAYS || '').split(',').map(s => s.trim().slice(0, 3).toLowerCase()).filter(Boolean);
 const TZ = 'America/New_York';
 const UA = 'FamilyEventsBot/0.1 (Kinlight family app)';
 const here = p => new URL(p, import.meta.url);
@@ -82,6 +85,9 @@ const now = Date.now();
 const towns = await readJSON(TOWNS_FILE, []);
 const cache = await readJSON(CACHE_FILE, { towns: {} });
 let searchesUsed = 0, townsChanged = false;
+const todayNY = new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short' }).format(new Date(now)).toLowerCase();
+const searchDay = !SEARCH_DAYS.length || SEARCH_DAYS.includes(todayNY);
+if (KEY && !searchDay) console.log(`Today is ${todayNY}; Google searches only run on ${SEARCH_DAYS.join(', ')}. Re-adding saved Google events.`);
 const report = [];
 
 if (!KEY) console.log('No SERPAPI_KEY set, so no new Google searches. Re-adding the last saved Google events.');
@@ -92,7 +98,9 @@ for (const t of towns) {
     if (g) { Object.assign(t, g); townsChanged = true; }
   }
   const saved = cache.towns[t.town];
-  const due = !saved || now - Date.parse(saved.searched) > EVERY_DAYS * 86400000 - 3600000;
+  const due = SEARCH_DAYS.length
+    ? searchDay && (!saved || now - Date.parse(saved.searched) > 12 * 3600000)   // search day: once per day
+    : !saved || now - Date.parse(saved.searched) > EVERY_DAYS * 86400000 - 3600000;
   if (!KEY || !due || searchesUsed >= MAX_SEARCHES) {
     report.push({ town: t.town, status: saved ? `saved from ${saved.searched.slice(0, 10)}` : 'not searched yet', events: saved?.events.length || 0 });
     continue;
