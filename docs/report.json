@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T11:30:14.086Z",
+  "generated": "2026-12-12T10:59:21.467Z",
   "report": [
     {
       "source": "garfield-library",
@@ -9,17 +9,17 @@
     {
       "source": "clifton-library",
       "status": "ok",
-      "events": 21
+      "events": 20
     },
     {
       "source": "newark-library",
       "status": "ok",
-      "events": 42
+      "events": 39
     },
     {
       "source": "passaic-county",
       "status": "ok",
-      "events": 5
+      "events": 4
     },
     {
       "source": "garfield-city",
@@ -29,22 +29,22 @@
     {
       "source": "allendale-library",
       "status": "ok",
-      "events": 6
+      "events": 7
     },
     {
       "source": "bergenfield-library",
       "status": "ok",
-      "events": 14
+      "events": 13
     },
     {
       "source": "bloomfield-library",
-      "status": "ok, 1 of 1 feed(s) failed",
-      "events": 0
+      "status": "ok",
+      "events": 7
     },
     {
       "source": "bogota-library",
       "status": "ok",
-      "events": 22
+      "events": 20
     },
     {
       "source": "cliffside-park-library",
@@ -53,7 +53,7 @@
     },
     {
       "source": "closter-library",
-      "status": "ok, 1 of 1 feed(s) failed",
+      "status": "ok",
       "events": 0
     },
     {
@@ -84,12 +84,12 @@
     {
       "source": "emerson-library",
       "status": "ok",
-      "events": 13
+      "events": 12
     },
     {
       "source": "englewood-library",
       "status": "ok",
-      "events": 10
+      "events": 11
     },
     {
       "source": "fair-lawn-library",
@@ -104,17 +104,17 @@
     {
       "source": "glen-ridge-library",
       "status": "ok",
-      "events": 33
+      "events": 32
     },
     {
       "source": "glen-rock-library",
       "status": "ok",
-      "events": 26
+      "events": 27
     },
     {
       "source": "hackensack-library",
       "status": "ok",
-      "events": 42
+      "events": 45
     },
     {
       "source": "harrington-park-library",
@@ -129,12 +129,12 @@
     {
       "source": "haworth-library",
       "status": "ok",
-      "events": 18
+      "events": 17
     },
     {
       "source": "hawthorne-library",
       "status": "ok",
-      "events": 22
+      "events": 21
     },
     {
       "source": "hillsdale-library",
@@ -149,27 +149,27 @@
     {
       "source": "leonia-library",
       "status": "ok",
-      "events": 26
+      "events": 25
     },
     {
       "source": "lodi-library",
       "status": "ok",
-      "events": 8
+      "events": 7
     },
     {
       "source": "lyndhurst-library",
       "status": "ok",
-      "events": 14
+      "events": 13
     },
     {
       "source": "maywood-library",
       "status": "ok",
-      "events": 37
+      "events": 36
     },
     {
       "source": "montclair-library",
       "status": "ok",
-      "events": 65
+      "events": 62
     },
     {
       "source": "montvale-library",
@@ -184,17 +184,17 @@
     {
       "source": "northvale-library",
       "status": "ok",
-      "events": 20
+      "events": 19
     },
     {
       "source": "nutley-library",
       "status": "ok",
-      "events": 21
+      "events": 19
     },
     {
       "source": "oakland-library",
       "status": "ok",
-      "events": 11
+      "events": 10
     },
     {
       "source": "old-tappan-library",
@@ -204,12 +204,12 @@
     {
       "source": "oradell-library",
       "status": "ok",
-      "events": 14
+      "events": 13
     },
     {
       "source": "palisades-park-library",
       "status": "ok",
-      "events": 25
+      "events": 24
     },
     {
       "source": "paramus-library",
@@ -249,7 +249,7 @@
     {
       "source": "rochelle-park-library",
       "status": "ok",
-      "events": 21
+      "events": 20
     },
     {
       "source": "roseland-library",
@@ -259,27 +259,27 @@
     {
       "source": "rutherford-library",
       "status": "ok",
-      "events": 13
+      "events": 9
     },
     {
       "source": "saddle-brook-library",
       "status": "ok",
-      "events": 25
+      "events": 24
     },
     {
       "source": "secaucus-library",
       "status": "ok",
-      "events": 34
+      "events": 31
     },
     {
       "source": "south-orange-library",
       "status": "ok",
-      "events": 9
+      "events": 8
     },
     {
       "source": "teaneck-library",
       "status": "ok",
-      "events": 20
+      "events": 19
     },
     {
       "source": "tenafly-library",
@@ -299,12 +299,12 @@
     {
       "source": "wallington-library",
       "status": "ok",
-      "events": 7
+      "events": 6
     },
     {
       "source": "washington-township-library",
       "status": "ok",
-      "events": 26
+      "events": 23
     },
     {
       "source": "west-caldwell-library",
@@ -314,12 +314,12 @@
     {
       "source": "west-orange-library",
       "status": "ok",
-      "events": 16
+      "events": 15
     },
     {
       "source": "westwood-library",
       "status": "ok",
-      "events": 28
+      "events": 27
     },
     {
       "source": "wood-ridge-library",
@@ -329,7 +329,7 @@
     {
       "source": "wyckoff-library",
       "status": "ok",
-      "events": 19
+      "events": 17
     }
   ]
 }
