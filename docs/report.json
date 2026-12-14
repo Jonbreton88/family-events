@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:20:00.583Z",
+  "generated": "2026-12-14T20:27:20.219Z",
   "report": [
     {
       "source": "garfield-library",
@@ -143,8 +143,8 @@
     },
     {
       "source": "ho-ho-kus-library",
-      "status": "ok",
-      "events": 7
+      "status": "ok, 1 of 1 feed(s) failed",
+      "events": 0
     },
     {
       "source": "leonia-library",
@@ -214,7 +214,7 @@
     {
       "source": "paramus-library",
       "status": "ok",
-      "events": 24
+      "events": 25
     },
     {
       "source": "park-ridge-library",
