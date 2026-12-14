@@ -3,8 +3,8 @@
 // and saves them to docs/trails.json for the SalvAmor Walks tab.
 // Run: node fetch-trails.js   (Node 22, no packages needed)
 
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
 
 const LAYERS = [
   {
@@ -44,7 +44,7 @@ const LAYERS = [
 
 const PAGE_SIZE = 2000; // the server's maximum per request
 const MIN_MILES = 0.3;
-const OUT_FILE = path.join(__dirname, "docs", "trails.json");
+const OUT_FILE = path.join(import.meta.dirname, "docs", "trails.json");
 const GARFIELD = { lat: 40.8815, lon: -74.1132 };
 
 function isYes(v) {
