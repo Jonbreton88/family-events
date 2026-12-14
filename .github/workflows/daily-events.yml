@@ -27,6 +27,14 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           SEARCH_DAYS: "Tue,Fri"
         run: node fetch-google-events.js
+      - name: Update hiking trails (Mondays, or when run by hand)
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(TZ=America/New_York date +%a)" = "Mon" ] || [ ! -f docs/trails.json ]; then
+            node fetch-trails.js
+          else
+            echo "Not Monday, skipping trails."
+          fi
       - name: Save the new events list
         run: |
           git config user.name "events-bot"
