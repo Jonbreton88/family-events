@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:41:02.100Z",
+  "generated": "2026-12-26T10:29:40.959Z",
   "report": [
     {
       "source": "garfield-library",
@@ -114,7 +114,7 @@
     {
       "source": "hackensack-library",
       "status": "ok",
-      "events": 48
+      "events": 50
     },
     {
       "source": "harrington-park-library",
@@ -214,7 +214,7 @@
     {
       "source": "paramus-library",
       "status": "ok",
-      "events": 53
+      "events": 56
     },
     {
       "source": "park-ridge-library",
@@ -249,7 +249,7 @@
     {
       "source": "rochelle-park-library",
       "status": "ok",
-      "events": 23
+      "events": 24
     },
     {
       "source": "roseland-library",
@@ -279,7 +279,7 @@
     {
       "source": "teaneck-library",
       "status": "ok",
-      "events": 34
+      "events": 35
     },
     {
       "source": "tenafly-library",
@@ -314,7 +314,7 @@
     {
       "source": "west-orange-library",
       "status": "ok",
-      "events": 25
+      "events": 26
     },
     {
       "source": "westwood-library",
