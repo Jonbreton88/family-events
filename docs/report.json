@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-28T10:48:57.742Z",
+  "generated": "2026-12-29T10:46:39.972Z",
   "report": [
     {
       "source": "garfield-library",
       "status": "ok",
-      "events": 22
+      "events": 23
     },
     {
       "source": "clifton-library",
       "status": "ok",
-      "events": 31
+      "events": 36
     },
     {
       "source": "newark-library",
@@ -29,22 +29,22 @@
     {
       "source": "allendale-library",
       "status": "ok",
-      "events": 8
+      "events": 9
     },
     {
       "source": "bergenfield-library",
       "status": "ok",
-      "events": 16
+      "events": 18
     },
     {
       "source": "bloomfield-library",
       "status": "ok",
-      "events": 9
+      "events": 10
     },
     {
       "source": "bogota-library",
       "status": "ok",
-      "events": 27
+      "events": 29
     },
     {
       "source": "cliffside-park-library",
@@ -64,22 +64,22 @@
     {
       "source": "demarest-library",
       "status": "ok",
-      "events": 29
+      "events": 33
     },
     {
       "source": "dixon-homestead-library",
       "status": "ok",
-      "events": 11
+      "events": 12
     },
     {
       "source": "east-rutherford-library",
       "status": "ok",
-      "events": 9
+      "events": 8
     },
     {
       "source": "elmwood-park-library",
       "status": "ok",
-      "events": 7
+      "events": 21
     },
     {
       "source": "emerson-library",
@@ -89,12 +89,12 @@
     {
       "source": "englewood-library",
       "status": "ok",
-      "events": 26
+      "events": 27
     },
     {
       "source": "fair-lawn-library",
       "status": "ok",
-      "events": 34
+      "events": 35
     },
     {
       "source": "franklin-lakes-library",
@@ -104,22 +104,22 @@
     {
       "source": "glen-ridge-library",
       "status": "ok",
-      "events": 39
+      "events": 38
     },
     {
       "source": "glen-rock-library",
       "status": "ok",
-      "events": 40
+      "events": 43
     },
     {
       "source": "hackensack-library",
       "status": "ok",
-      "events": 54
+      "events": 55
     },
     {
       "source": "harrington-park-library",
       "status": "ok",
-      "events": 6
+      "events": 7
     },
     {
       "source": "hasbrouck-heights-library",
@@ -129,12 +129,12 @@
     {
       "source": "haworth-library",
       "status": "ok",
-      "events": 22
+      "events": 23
     },
     {
       "source": "hawthorne-library",
       "status": "ok",
-      "events": 19
+      "events": 20
     },
     {
       "source": "hillsdale-library",
@@ -144,12 +144,12 @@
     {
       "source": "ho-ho-kus-library",
       "status": "ok",
-      "events": 6
+      "events": 5
     },
     {
       "source": "leonia-library",
       "status": "ok",
-      "events": 48
+      "events": 50
     },
     {
       "source": "lodi-library",
@@ -164,27 +164,27 @@
     {
       "source": "maywood-library",
       "status": "ok",
-      "events": 25
+      "events": 24
     },
     {
       "source": "montclair-library",
       "status": "ok",
-      "events": 94
+      "events": 99
     },
     {
       "source": "montvale-library",
       "status": "ok",
-      "events": 10
+      "events": 11
     },
     {
       "source": "new-milford-library",
       "status": "ok",
-      "events": 36
+      "events": 35
     },
     {
       "source": "northvale-library",
       "status": "ok",
-      "events": 9
+      "events": 7
     },
     {
       "source": "nutley-library",
@@ -194,12 +194,12 @@
     {
       "source": "oakland-library",
       "status": "ok",
-      "events": 16
+      "events": 19
     },
     {
       "source": "old-tappan-library",
       "status": "ok",
-      "events": 19
+      "events": 21
     },
     {
       "source": "oradell-library",
@@ -214,7 +214,7 @@
     {
       "source": "paramus-library",
       "status": "ok",
-      "events": 64
+      "events": 66
     },
     {
       "source": "park-ridge-library",
@@ -224,17 +224,17 @@
     {
       "source": "ramsey-library",
       "status": "ok",
-      "events": 51
+      "events": 53
     },
     {
       "source": "ridgefield-park-library",
       "status": "ok",
-      "events": 20
+      "events": 24
     },
     {
       "source": "ridgefield-library",
       "status": "ok",
-      "events": 26
+      "events": 27
     },
     {
       "source": "river-edge-library",
@@ -244,22 +244,22 @@
     {
       "source": "river-vale-library",
       "status": "ok",
-      "events": 26
+      "events": 29
     },
     {
       "source": "rochelle-park-library",
       "status": "ok",
-      "events": 27
+      "events": 28
     },
     {
       "source": "roseland-library",
       "status": "ok",
-      "events": 23
+      "events": 24
     },
     {
       "source": "rutherford-library",
       "status": "ok",
-      "events": 16
+      "events": 19
     },
     {
       "source": "saddle-brook-library",
@@ -274,22 +274,22 @@
     {
       "source": "south-orange-library",
       "status": "ok",
-      "events": 5
+      "events": 6
     },
     {
       "source": "teaneck-library",
       "status": "ok",
-      "events": 41
+      "events": 40
     },
     {
       "source": "tenafly-library",
       "status": "ok",
-      "events": 46
+      "events": 44
     },
     {
       "source": "upper-saddle-river-library",
       "status": "ok",
-      "events": 13
+      "events": 12
     },
     {
       "source": "waldwick-library",
@@ -304,7 +304,7 @@
     {
       "source": "washington-township-library",
       "status": "ok",
-      "events": 33
+      "events": 34
     },
     {
       "source": "west-caldwell-library",
@@ -314,22 +314,22 @@
     {
       "source": "west-orange-library",
       "status": "ok",
-      "events": 28
+      "events": 29
     },
     {
       "source": "westwood-library",
       "status": "ok",
-      "events": 30
+      "events": 35
     },
     {
       "source": "wood-ridge-library",
       "status": "ok",
-      "events": 11
+      "events": 13
     },
     {
       "source": "wyckoff-library",
       "status": "ok",
-      "events": 31
+      "events": 32
     }
   ]
 }

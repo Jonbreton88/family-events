@@ -150,7 +150,7 @@
    ]
   },
   "Hoboken, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-QmlsaW5ndWFsIFN0b3J5IFRp",
@@ -195,6 +195,30 @@
      "source": {
       "id": "google",
       "name": "Found on Google (via eventbrite.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-SG9ib2tlbiBFbGtzIENoaWxp",
+     "title": "Hoboken Elks Chili Cook Off 🍲🌶",
+     "start": "2027-01-03T18:00:00.000Z",
+     "end": "2027-01-03T19:00:00.000Z",
+     "allDay": false,
+     "location": "Elks Lodge 74, Elks Lodge 74, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "https://www.facebook.com/events/elks-lodge/hoboken-elks-chili-cook-off/29315203034756528/",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJh7M0PbtBAG9u7mfznJgSafX497GzZyrFgHISZnsjrU8Qd7IzEaAAf4msuj_nxCsSk-_2rbsy68l86A",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via facebook.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -273,6 +297,30 @@
      }
     },
     {
+     "id": "google-U3VucmlzZSBZb2dhIENvbGxl",
+     "title": "Sunrise Yoga Collective",
+     "start": "2027-01-02T12:00:00.000Z",
+     "end": "2027-01-02T13:00:00.000Z",
+     "allDay": false,
+     "location": "Pier A Park, Pier A Park, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "https://www.eventbrite.com/e/1990677556158?aff=ebdiglgoogleliveevents",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk693iwX8XyvL9slJNBPwMQ4A571_iEiQFooxhgXFtd7pvvZmuSaUGpHm_JcdkoJpTf0j_YUMK8onTT2k",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via eventbrite.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-S2lkcycgUm9ja2luIE5ZRSBQ",
      "title": "Kids' Rockin NYE Party",
      "start": "2026-12-31T22:00:00.000Z",
@@ -321,10 +369,10 @@
      }
     },
     {
-     "id": "google-RGFuY2UgUGFydHl8MTc5ODMy",
+     "id": "google-RGFuY2UgUGFydHl8MTc5ODg0",
      "title": "Dance Party",
-     "start": "2026-12-27T00:00:00.000Z",
-     "end": "2026-12-27T01:00:00.000Z",
+     "start": "2027-01-02T00:00:00.000Z",
+     "end": "2027-01-02T01:00:00.000Z",
      "allDay": false,
      "location": "Madd Hatter Hoboken, Madd Hatter Hoboken, Hoboken, NJ",
      "town": "Hoboken",
@@ -333,36 +381,12 @@
      "lon": -74.0324,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e484cb7c28c21dba0881b/images/DPTWwKoZpYk7LmqnJpERxmoIZgbk6L9bpdMwm3yxtJc.jpg",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuj8cUANuX28KTMNNWI71qriUHuA_owZ9yvcB6xTPVlwOMx6IbnfS5GupcTBdkDzDaaCzxH9J5lk0GvVU",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
       "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-S2lkcyBBcnQgQ2xhc3Nlc3wx",
-     "title": "Kids Art Classes",
-     "start": "2026-12-29T15:00:00.000Z",
-     "end": "2026-12-29T16:00:00.000Z",
-     "allDay": false,
-     "location": "Hoboken Historical Museum, Hoboken Historical Museum, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "https://parentguidenews.com/events/category/arts-crafts/day/2026-12-29/",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU8sdn-0WNNP1_3ECBtdOy36xZofGfMtyzE6C9sYXJvd_n8XoRMswraYx0SVfiDj-Ti6gp3TM52AE9BQ4",
-     "family": true,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via parentguidenews.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -393,8 +417,8 @@
      }
     },
     {
-     "id": "google-UmlzZSAmIFJlYWR8MTc5ODU1",
-     "title": "Rise & Read",
+     "id": "google-UmlzZSAmIFJlYWQgLSBhdCBH",
+     "title": "Rise & Read - at Grand",
      "start": "2026-12-29T15:30:00.000Z",
      "end": "2026-12-29T16:30:00.000Z",
      "allDay": false,
@@ -405,12 +429,84 @@
      "lon": -74.0324,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e484cb7c28c21dba0881b/images/D1LaHjucmCSwVHBfbdwM1qmvKmdkkO-xkBsXmYIE7Hc.jpg",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXamBh9-PV843z4Ro1Oy9BKcxtM-WCTpjxI1_REouupa2nD6f0iUf-bzOyXu4bHgAxWfBxNTmg7ztHfTw",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
       "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-TmV3IFllYXJzIEV2ZSBQYXJ0",
+     "title": "New Years Eve Party",
+     "start": "2027-01-01T02:00:00.000Z",
+     "end": "2027-01-01T03:00:00.000Z",
+     "allDay": false,
+     "location": "The Shannon, The Shannon, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiwWllR1ulKz1ih9Rc3zea_c8KRoWUzejRqTllh5HTiF2r6GKdOw8F5I2JQp8WyRn0OD6-bKd_P4xxpqc",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-V2lsbGllIE1jQnJpZGUnc3wx",
+     "title": "Willie McBride's",
+     "start": "2027-01-03T03:00:00.000Z",
+     "end": "2027-01-03T04:00:00.000Z",
+     "allDay": false,
+     "location": "Willie McBride’s, Willie McBride’s, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "https://www.bandsintown.com/e/109082114?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFSe1C70y7wNU0RDd1Ow7R17zM8IKBYzgF8J3JK4qu6Jftu1xxkUnCawcVigkhZhK401peS8YwoOIYyI0",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via bandsintown.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-TmV3IFllYXIncyBFdmUgTWFz",
+     "title": "New Year's Eve Masquerade",
+     "start": "2027-01-01T02:00:00.000Z",
+     "end": "2027-01-01T03:00:00.000Z",
+     "allDay": false,
+     "location": "Tally-Ho, Tally-Ho, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "https://www.eventbrite.com/e/1996323803235?aff=ebdiglgoogleliveevents",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYXu-oUBKCcf4-DYIajM5xomDMbAAtOJyRsstAgwYKYzxmra3v39QaBPVds--TQFS7iJtCL3jKOGsHPqg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via eventbrite.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -435,78 +531,6 @@
      "source": {
       "id": "google",
       "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TmV3IFllYXJzIEV2ZSBQYXJ0",
-     "title": "New Years Eve Party",
-     "start": "2027-01-01T02:00:00.000Z",
-     "end": "2027-01-01T03:00:00.000Z",
-     "allDay": false,
-     "location": "The Shannon, The Shannon, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "https://www.eventbrite.com/e/2003999463341?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQbICo4oTvmPKBpx9g2TyC39YW1K-xBWhVlNzaybT802oyrWMm9nmCjqDqiti5EP9u7jnYX5gm70zRuU",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TmV3IFllYXJzIEV2ZSBQYXJ0",
-     "title": "New Years Eve Party",
-     "start": "2027-01-01T02:00:00.000Z",
-     "end": "2027-01-01T03:00:00.000Z",
-     "allDay": false,
-     "location": "The Hoboken Biergarten, The Hoboken Biergarten, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbJjGi-npewe2sTVPaHWG_IV_x81jU64M39-djw6k92auu-oxjrX2KXE_PQ5ruTLuB67d4bH9ZgywNFVo",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TllFIEtpZCdzIFBhcnR5fDE3",
-     "title": "NYE Kid's Party",
-     "start": "2026-12-31T15:30:00.000Z",
-     "end": "2026-12-31T16:30:00.000Z",
-     "allDay": false,
-     "location": "The Hoboken Biergarten, The Hoboken Biergarten, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA2qA43W49QARKu1ZKo95vXXJuiW-7QuYbQVW7Sq47drw8SLu6ta4Wh2_lF0jja3w3r7xRXYx4GgnraeU",
-     "family": true,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -561,6 +585,54 @@
      }
     },
     {
+     "id": "google-TllFIEtpZCdzIFBhcnR5fDE3",
+     "title": "NYE Kid's Party",
+     "start": "2026-12-31T15:30:00.000Z",
+     "end": "2026-12-31T16:30:00.000Z",
+     "allDay": false,
+     "location": "The Hoboken Biergarten, The Hoboken Biergarten, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA2qA43W49QARKu1ZKo95vXXJuiW-7QuYbQVW7Sq47drw8SLu6ta4Wh2_lF0jja3w3r7xRXYx4GgnraeU",
+     "family": true,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-TmV3IFllYXJzIEV2ZSBQYXJ0",
+     "title": "New Years Eve Party",
+     "start": "2027-01-01T01:00:00.000Z",
+     "end": "2027-01-01T02:00:00.000Z",
+     "allDay": false,
+     "location": "The Hoboken Biergarten, The Hoboken Biergarten, Hoboken, NJ",
+     "town": "Hoboken",
+     "county": "Hudson",
+     "lat": 40.7433,
+     "lon": -74.0324,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbJjGi-npewe2sTVPaHWG_IV_x81jU64M39-djw6k92auu-oxjrX2KXE_PQ5ruTLuB67d4bH9ZgywNFVo",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-Qm9hcmQgR2FtZSBOaWdodCAo",
      "title": "Board Game Night (400+ Game Library)",
      "start": "2027-01-27T00:00:00.000Z",
@@ -585,30 +657,6 @@
      }
     },
     {
-     "id": "google-TmV3IFllYXIncyBFdmUgTWFz",
-     "title": "New Year's Eve Masquerade",
-     "start": "2027-01-01T02:00:00.000Z",
-     "end": "2027-01-01T03:00:00.000Z",
-     "allDay": false,
-     "location": "Tally-Ho, Tally-Ho, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "https://www.eventbrite.com/e/1996323803235?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYXu-oUBKCcf4-DYIajM5xomDMbAAtOJyRsstAgwYKYzxmra3v39QaBPVds--TQFS7iJtCL3jKOGsHPqg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-TmV3IFllYXIncyBFdmV8MTc5",
      "title": "New Year's Eve",
      "start": "2026-12-31T05:00:00.000Z",
@@ -620,61 +668,37 @@
      "lat": 40.7433,
      "lon": -74.0324,
      "description": "",
-     "url": "https://branchburg.williemcbrides.com/",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvvuvv8wLLoJBD_0ESFDFL_2IU28yoTfe6BBx1W1Cc9uBJZmYUMykeywJpN4zpdY-jZxcK4yCijs0F3FQ",
+     "url": "",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgzo1bN7l5Froj8mp5jiKuAxoqOvKr5AFy0mgOuyhI6jeQLqdYpZiCCDTcVev-vCYEaNd_yjpd0eHK53I",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via williemcbrides.com)",
+      "name": "Found on Google",
       "kind": "found",
       "type": "google",
       "page": ""
      }
     },
     {
-     "id": "google-SG9ib2tlbiBFbGtzIENoaWxp",
-     "title": "Hoboken Elks Chili Cook Off 🍲🌶",
-     "start": "2027-01-03T18:00:00.000Z",
-     "end": "2027-01-03T19:00:00.000Z",
+     "id": "google-RHVuZ2VvbnMgJiBEcmFnb25z",
+     "title": "Dungeons & Dragons (D&D)",
+     "start": "2027-01-16T18:00:00.000Z",
+     "end": "2027-01-16T19:00:00.000Z",
      "allDay": false,
-     "location": "Elks Lodge 74, Elks Lodge 74, Hoboken, NJ",
+     "location": "Play! Hoboken, Play! Hoboken, Hoboken, NJ",
      "town": "Hoboken",
      "county": "Hudson",
      "lat": 40.7433,
      "lon": -74.0324,
      "description": "",
-     "url": "https://www.facebook.com/events/elks-lodge/hoboken-elks-chili-cook-off/29315203034756528/",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJh7M0PbtBAG9u7mfznJgSafX497GzZyrFgHISZnsjrU8Qd7IzEaAAf4msuj_nxCsSk-_2rbsy68l86A",
+     "url": "",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRy6uHKUwuQxcXKveqG6YemQD4ZklZCVR-YKv5OA8I9kGnhj9E6x6LEM8qUdLhQq0UAmwQIiG14rkLIElc",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via facebook.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-U3VucmlzZSBZb2dhIENvbGxl",
-     "title": "Sunrise Yoga Collective",
-     "start": "2027-01-02T12:00:00.000Z",
-     "end": "2027-01-02T13:00:00.000Z",
-     "allDay": false,
-     "location": "Pier A Park, Pier A Park, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "https://www.eventbrite.com/e/1990677556158?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk693iwX8XyvL9slJNBPwMQ4A571_iEiQFooxhgXFtd7pvvZmuSaUGpHm_JcdkoJpTf0j_YUMK8onTT2k",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
+      "name": "Found on Google",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -705,72 +729,24 @@
      }
     },
     {
-     "id": "google-U3Rvcnl0aW1lIGF0IHRoZSBN",
-     "title": "Storytime at the Museum",
-     "start": "2027-01-01T15:00:00.000Z",
-     "end": "2027-01-01T16:00:00.000Z",
+     "id": "google-VGVxdWlsYSAmIE1hcmdhcml0",
+     "title": "Tequila & Margarita Experience",
+     "start": "2027-01-27T23:00:00.000Z",
+     "end": "2027-01-28T00:00:00.000Z",
      "allDay": false,
-     "location": "Hoboken Historical Museum, Hoboken Historical Museum, Hoboken, NJ",
+     "location": "W Hoboken, W Hoboken, Hoboken, NJ",
      "town": "Hoboken",
      "county": "Hudson",
      "lat": 40.7433,
      "lon": -74.0324,
      "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSysd47KOlsVSIV4B7Qk0gqK-eFnExwwaS_2tZ9eNZEmLOMBbKuVUJHkaIDLLo0Rest3RRJUbnC7RuOOPs",
-     "family": true,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TWVldCBmb3IgY29mZmVlfDE3",
-     "title": "Meet for coffee",
-     "start": "2026-12-26T18:00:00.000Z",
-     "end": "2026-12-26T19:00:00.000Z",
-     "allDay": false,
-     "location": "Dear Maud, Dear Maud, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "https://www.instagram.com/p/DJ7WYJDSTA0/",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShdY76Dlr8NNNNqdwa_AARKvXQhwxlAVXNOmoqDCxzYFxj7xyLfWz4I-1S26RJ9h1gxZcsc0G86oxKuH8",
+     "url": "https://www.eventbrite.com/e/2006342745160?aff=ebdiglgoogleliveevents",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbImaHfLzG9RyuVjthDw-5uIFpjgkk09mKoH1RFUkcd1S0QxQsINjI075303kJasRxmBSwc716a2YQjW4",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via instagram.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-QmVnaW5uZXIgRnJpZW5kbHkg",
-     "title": "Beginner Friendly Campaign",
-     "start": "2026-12-28T00:00:00.000Z",
-     "end": "2026-12-28T01:00:00.000Z",
-     "allDay": false,
-     "location": "Play! Hoboken, Play! Hoboken, Hoboken, NJ",
-     "town": "Hoboken",
-     "county": "Hudson",
-     "lat": 40.7433,
-     "lon": -74.0324,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhM22H8KHXRn_iRiJ0p_8fRkXuldpQEM2FN-6_7POgMsGGd250si8waleE04pD-5ubkH5NtNOgyzHudjk",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
+      "name": "Found on Google (via eventbrite.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -801,19 +777,19 @@
      }
     },
     {
-     "id": "google-V2lsbGllIE1jQnJpZGUnc3wx",
-     "title": "Willie McBride's",
-     "start": "2027-01-03T03:00:00.000Z",
-     "end": "2027-01-03T04:00:00.000Z",
+     "id": "google-QmVnaW5uZXIgRnJpZW5kbHkg",
+     "title": "Beginner Friendly Campaign",
+     "start": "2027-01-04T00:00:00.000Z",
+     "end": "2027-01-04T01:00:00.000Z",
      "allDay": false,
-     "location": "Willie McBride’s, Willie McBride’s, Hoboken, NJ",
+     "location": "Play! Hoboken, Play! Hoboken, Hoboken, NJ",
      "town": "Hoboken",
      "county": "Hudson",
      "lat": 40.7433,
      "lon": -74.0324,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxP4eM2KHSTnkuF1TuUvswyP1AknCDn_acNbrmmV9VryklMaJwjTFb74cG-7JggfdkyVGwJrEGipYRyrg",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhM22H8KHXRn_iRiJ0p_8fRkXuldpQEM2FN-6_7POgMsGGd250si8waleE04pD-5ubkH5NtNOgyzHudjk",
      "family": false,
      "free": false,
      "source": {
@@ -827,7 +803,7 @@
    ]
   },
   "Clifton, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-VGhlIEZpbmFsIENvdW50ZG93",
@@ -866,7 +842,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e485cdea40009962021d6/images/d4qZBcvzhd82Z6xXXeVDB8KN8iR4VY93eHTnipaYBcc.jpg",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XO7TeDJBQrKzJL_nIxMAMgw.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -913,13 +889,13 @@
      "lat": 40.8584,
      "lon": -74.1638,
      "description": "",
-     "url": "https://auramaine.com/event/123125/",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTprId_0ICA278sJg5ESmGh33esFn5k0jwPLF30Kd8Dr4IiBQc-rRIJ1Gxr-H1y7kyMgCwO1ElTApaXw5Q",
+     "url": "https://www.instagram.com/reel/Dg6VODpj5KG/",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUrcoWiHW8O-R_-6FC4maom_uvos-Xj91Ji0FvdcwrCTEorwqXnePOjSTVi1gABWc8exVZIHIjG7UeArk",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via auramaine.com)",
+      "name": "Found on Google (via instagram.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -950,30 +926,6 @@
      }
     },
     {
-     "id": "google-Q2hyaXN0bWFzIFBhcnR5IHdp",
-     "title": "Christmas Party with NADIM",
-     "start": "2026-12-25T20:00:00.000Z",
-     "end": "2026-12-25T21:00:00.000Z",
-     "allDay": false,
-     "location": "Sultan Palace, Sultan Palace, Clifton, NJ",
-     "town": "Clifton",
-     "county": "Passaic",
-     "lat": 40.8584,
-     "lon": -74.1638,
-     "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e485cdea40009962021d6/images/NN52NtaHmGtAzLeQUHdf4gFNx-zD4Mzu4-hxTKiKmEs.jpg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-TWFmIFRlZXNraSAmIE0gUm93",
      "title": "Maf Teeski & M Row & Pop Kreep & DRose",
      "start": "2026-12-30T00:00:00.000Z",
@@ -986,7 +938,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "https://flite.city/e/maf-teeski-drose-jay5ive-2",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpHtXAZUGTr2fzhDybtxbL7BLykrj9Z88U6Gxq2jvcE3Nm0yeXkQLcdsfZB0__Yybw8jwijo4tUm9LBpM",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4AdMMKtgEoG96JNTcP-WUkh1K4P4W3eXAthw3XsCAvde-vMQf6XrREr8lcGxQw6_nFL7QOKftjkJRKm8",
      "family": false,
      "free": false,
      "source": {
@@ -998,48 +950,24 @@
      }
     },
     {
-     "id": "google-Um9jayBWb2ljZXMgUHJlc2Vu",
-     "title": "Rock Voices Presents: Horn Bands of the '60s, '70s & '80s",
-     "start": "2027-01-10T21:00:00.000Z",
-     "end": "2027-01-10T22:00:00.000Z",
+     "id": "google-Q2hlbWljYWwtWCwgQ29xdWV0",
+     "title": "Chemical-X, Coquettish, Carpool Kamikaze, Saint Valentine",
+     "start": "2027-01-03T00:00:00.000Z",
+     "end": "2027-01-03T01:00:00.000Z",
      "allDay": false,
-     "location": "Woodrow Wilson Middle School, Woodrow Wilson Middle School, Clifton, NJ",
+     "location": "Dingbatz, Dingbatz, Clifton, NJ",
      "town": "Clifton",
      "county": "Passaic",
      "lat": 40.8584,
      "lon": -74.1638,
      "description": "",
-     "url": "https://www.eventbrite.com/e/2005645780520?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG9mVoXnb_hMdrt32sQvPhc-QD8q1b7P2gj5aPLPwNM9ev_p7s8Z5EiT4APgX35RRumAEvtStFjH7qz2w",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/SgEEc8xdf0nJD2Hkn9vaKpnx85kz3P3p7w-_ltb2B6Q.jpg",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-VGhlIE9yaWdpbmFsIENvcHl8",
-     "title": "The Original Copy",
-     "start": "2026-12-27T02:00:00.000Z",
-     "end": "2026-12-27T03:00:00.000Z",
-     "allDay": false,
-     "location": "The Shannon Rose, The Shannon Rose, Clifton, NJ",
-     "town": "Clifton",
-     "county": "Passaic",
-     "lat": 40.8584,
-     "lon": -74.1638,
-     "description": "",
-     "url": "https://www.bandsintown.com/e/108333982?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkAP2_zlkRAkMGAUcwqNWuEZTf9MCJqe2vOXGhWHVRPecGeJw2x8ORt6Zt5ifta2KHQlL9WAw1luRaiAM",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via bandsintown.com)",
+      "name": "Found on Google",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1057,37 +985,13 @@
      "lat": 40.8584,
      "lon": -74.1638,
      "description": "",
-     "url": "https://www.facebook.com/Bloomin5K/",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOcVVn2ALnXsya3ZylVg7rIgR9u2o2ZZWbamItPPCUhozgjuoAvqyDgzf-Xi-cNIC7_Ofw7kLpnQVEaOo",
+     "url": "https://running.life/en/event/bloomin-5k",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLMSqVvQdRCuOH5yL_7k2wesaamQkW2g4qWjv8qhtCJ5W4CmjcCKs_DYpXZhS4dPn0GM3P2Q6Ya33Kgws",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via facebook.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TWVldCBmb3IgY29mZmVlfDE3",
-     "title": "Meet for coffee",
-     "start": "2026-12-27T18:00:00.000Z",
-     "end": "2026-12-27T19:00:00.000Z",
-     "allDay": false,
-     "location": "Qahwah House Coffee - Clifton, Qahwah House Coffee - Clifton, Clifton, NJ",
-     "town": "Clifton",
-     "county": "Passaic",
-     "lat": 40.8584,
-     "lon": -74.1638,
-     "description": "",
-     "url": "https://nyunews.com/underthearch/beverage/2025/11/10/coffee-yemeni-qahwah-house/",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5y0_5z7TakQy4i_-MBleCsQlC9sK6MNVSKJ6uuDudG8PjB1CoQm2vZ7tgO-43Yf9TGLAjXqQFvuloOoA",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via nyunews.com)",
+      "name": "Found on Google (via running.life)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1118,19 +1022,19 @@
      }
     },
     {
-     "id": "google-Q2hlbWljYWwtWCwgQ29xdWV0",
-     "title": "Chemical-X, Coquettish, Carpool Kamikaze, Saint Valentine",
-     "start": "2027-01-03T00:00:00.000Z",
-     "end": "2027-01-03T01:00:00.000Z",
+     "id": "google-TWlub3IgU2l0dWF0aW9ufDE4",
+     "title": "Minor Situation",
+     "start": "2027-01-24T01:00:00.000Z",
+     "end": "2027-01-24T02:00:00.000Z",
      "allDay": false,
-     "location": "Dingbatz, Dingbatz, Clifton, NJ",
+     "location": "The Grand Saloon, The Grand Saloon, Clifton, NJ",
      "town": "Clifton",
      "county": "Passaic",
      "lat": 40.8584,
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e485cdea40009962021d6/images/d4qZBcvzhd82Z6xXXeVDB8rJrnWx3NN8NhxP0TEsdH0.jpg",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XHygbrbppyBAYOJPecuEa40.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1154,31 +1058,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e485cdea40009962021d6/images/d4qZBcvzhd82Z6xXXeVDB4AxFOk6xVCmL6aP5LakH48.jpg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-TWlub3IgU2l0dWF0aW9ufDE4",
-     "title": "Minor Situation",
-     "start": "2027-01-24T01:00:00.000Z",
-     "end": "2027-01-24T02:00:00.000Z",
-     "allDay": false,
-     "location": "The Grand Saloon, The Grand Saloon, Clifton, NJ",
-     "town": "Clifton",
-     "county": "Passaic",
-     "lat": 40.8584,
-     "lon": -74.1638,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_EnsJEKTuqCxHXJlFXaMQrLOeFdv4DccEcMFBQ-G8NYBQTpESABh455qfcHgLgW8L0J55T-cHWJiaQZA",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XLO3GfTRnJ8whSlPSxr5cdk.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1202,7 +1082,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1xHATiw0ItuekrWfr9XhPIlOPeDUW3QEvIT2oL7yEuGjZlfUNaTEFz8OpVEEZSirDnowj4ov_wK6zBg",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XHuklua2WTSql6Ajt3v4WVw.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1226,7 +1106,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8MlvUCmJlcfPH1fg0_qSdg73n_jsCI-0JmcddH4OJKv8m6rS5qkVLYsi-eHUQwO8ZQ-AmKhQT062uAew",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XAvC9X6nsypsZhvc08T2bEw.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1250,7 +1130,7 @@
      "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-XgtOKpYT1qfuVjsf499xSG_40F6mgKVkiIFpO1PQZ-WdXiuxXgo9U5YoxE6disNjXcoZz-J4oiy1ObE",
+     "image": "https://serpapi.com/searches/6b338fc40257bb65bf5b2714/images/XeVd7Py-PPE4FCbuD9n9XG5MrbEHfLSx_Jku2KPBxWQ.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1286,6 +1166,54 @@
      }
     },
     {
+     "id": "google-S2FyYW9rZSBOaWdodHwxODEw",
+     "title": "Karaoke Night",
+     "start": "2027-05-11T22:30:00.000Z",
+     "end": "2027-05-11T23:30:00.000Z",
+     "allDay": false,
+     "location": "UNO Pizzeria & Grill, UNO Pizzeria & Grill, Clifton, NJ",
+     "town": "Clifton",
+     "county": "Passaic",
+     "lat": 40.8584,
+     "lon": -74.1638,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHx_vZbaCp0HYmNyFcN96ueEmwdlhutYnzdy9eepGIYMsUHiCGJCsZea8GFf2QDpGaNQmyXBl3tKHHKc",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-TWVldCBmb3IgY29mZmVlfDE3",
+     "title": "Meet for coffee",
+     "start": "2027-01-10T18:00:00.000Z",
+     "end": "2027-01-10T19:00:00.000Z",
+     "allDay": false,
+     "location": "Qahwah House Coffee - Clifton, Qahwah House Coffee - Clifton, Clifton, NJ",
+     "town": "Clifton",
+     "county": "Passaic",
+     "lat": 40.8584,
+     "lon": -74.1638,
+     "description": "",
+     "url": "https://www.northjersey.com/picture-gallery/news/passaic/clifton/2022/12/01/yemen-coffee-qahwah-house-clifton-nj/10812519002/",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToi7eVBUNNBWkLX6WQkjfNXI0vJcs_JPA5AUfBqaFWFJsLeGzjQgJMNuc1MZ0PbNTXUdmwFjq_4hvxuEI",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via northjersey.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-TWFydmVsIFRyaXZpYXwxODAw",
      "title": "Marvel Trivia",
      "start": "2027-01-21T01:00:00.000Z",
@@ -1308,74 +1236,21 @@
       "type": "google",
       "page": ""
      }
-    }
-   ]
-  },
-  "Passaic, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
-   "events": [
-    {
-     "id": "google-VGhlIExhc3QgU2F0dXJkYXl8",
-     "title": "The Last Saturday",
-     "start": "2026-12-27T02:00:00.000Z",
-     "end": "2026-12-27T03:00:00.000Z",
-     "allDay": false,
-     "location": "Lotus, Lotus, Passaic, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "https://www.eventbrite.com/e/2004556865546?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu2z_oOyoPZBafR9LrM2NbmgYR7AYmSj4yV5MixklS1BgBJNowRq7vAPsJW0QssX1Zig2Hf5e8uFXQwfA",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
     },
     {
-     "id": "google-TkFWSURBRCBFTiBTVSBTQUxT",
-     "title": "NAVIDAD EN SU SALSA - NEW JERSEY",
-     "start": "2026-12-26T02:00:00.000Z",
-     "end": "2026-12-26T03:00:00.000Z",
+     "id": "google-U2VpbmZlbGQgVHJpdmlhfDE4",
+     "title": "Seinfeld Trivia",
+     "start": "2027-03-25T00:00:00.000Z",
+     "end": "2027-03-25T01:00:00.000Z",
      "allDay": false,
-     "location": "Fiesta Night Club & Restaurant, Fiesta Night Club & Restaurant, Passaic, NJ",
-     "town": "Passaic",
+     "location": "The Grand Saloon, The Grand Saloon, Clifton, NJ",
+     "town": "Clifton",
      "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "https://www.bandsintown.com/e/1041059194?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdif5K1oe3vlQeXdDK1p7GRQPx1EptfI-EWcFWSO3MJq9HPajb1C6dpQBpG_v7b9_ASha6kJdcGVIMjHk",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via bandsintown.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-U2FrIFBhc2UgMTgwNHwxNzk4",
-     "title": "Sak Pase 1804",
-     "start": "2027-01-02T02:00:00.000Z",
-     "end": "2027-01-02T03:00:00.000Z",
-     "allDay": false,
-     "location": "Lotus, Lotus, Passaic, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
+     "lat": 40.8584,
+     "lon": -74.1638,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e486053938199103216e0/images/qbhjVR_qLWSbCf8mWeQQmSG9oWagiwgSIf0PeYOVF1Q.jpg",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu3y5a9n9HTi0B6W-GfxRKolO3lSLZwUohaqaCEWUIfBcPxDPYLy9B0r-BlGaqEt65I6s0k64MAmNUdLs",
      "family": false,
      "free": false,
      "source": {
@@ -1385,26 +1260,31 @@
       "type": "google",
       "page": ""
      }
-    },
+    }
+   ]
+  },
+  "Passaic, NJ": {
+   "searched": "2026-12-29T10:46:56.163Z",
+   "events": [
     {
-     "id": "google-Uml0bW8gTGF0aW5vfDE3OTg0",
-     "title": "Ritmo Latino",
-     "start": "2026-12-28T02:00:00.000Z",
-     "end": "2026-12-28T03:00:00.000Z",
+     "id": "google-8J-HrfCfh7lTQUsgUEFTRSAx",
+     "title": "🇭🇹SAK PASE 1804🇭🇹",
+     "start": "2027-01-02T02:00:00.000Z",
+     "end": "2027-01-02T03:00:00.000Z",
      "allDay": false,
-     "location": "Mandala, Mandala, Passaic, NJ",
+     "location": "Lotus, Lotus, Passaic, NJ",
      "town": "Passaic",
      "county": "Passaic",
      "lat": 41.0462,
      "lon": -74.3178,
      "description": "",
-     "url": "https://tockify.com/thotyssey/detail/16232/1798423200000",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMjzLrNRXFcXl0o9Xa6r18l_3fO2OdEg1MYY2u_qli4G260axE8XZRtvP3hV6b1nkDfwnLimWotfHNK8",
+     "url": "https://events.musicofourdesire.com/event/jcwr-sak-pase-1804-party-new-york-city-united-states",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3WwexqUuSJzM7M4M8_QHxyCrZWBc8rGwVCIJ_JkgEvnlt8LG9ycvtuXlpIVSd0qac4VgSD4thTJgBQ1Y",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via tockify.com)",
+      "name": "Found on Google (via musicofourdesire.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1435,6 +1315,30 @@
      }
     },
     {
+     "id": "google-Uml0bW8gTGF0aW5vfDE3OTkw",
+     "title": "Ritmo Latino",
+     "start": "2027-01-04T02:00:00.000Z",
+     "end": "2027-01-04T03:00:00.000Z",
+     "allDay": false,
+     "location": "Mandala, Mandala, Passaic, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
+     "url": "https://trickdash.com/events/passaic/ritmo-latino-at-club-mandala-3bbdbc95/",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMjzLrNRXFcXl0o9Xa6r18l_3fO2OdEg1MYY2u_qli4G260axE8XZRtvP3hV6b1nkDfwnLimWotfHNK8",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via trickdash.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-Qm9vayBTaWduaW5nfDE4MDEz",
      "title": "Book Signing",
      "start": "2027-01-30T18:00:00.000Z",
@@ -1453,30 +1357,6 @@
      "source": {
       "id": "google",
       "name": "Found on Google (via frontedgepublishing.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-Um9jayBWb2ljZXMgUHJlc2Vu",
-     "title": "Rock Voices Presents: Horn Bands of the '60s, '70s & '80s",
-     "start": "2027-01-10T21:00:00.000Z",
-     "end": "2027-01-10T22:00:00.000Z",
-     "allDay": false,
-     "location": "Woodrow Wilson Middle School, Woodrow Wilson Middle School, Clifton, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "https://www.eventbrite.com/e/2005645780520?aff=ebdiglgoogleliveevents",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG9mVoXnb_hMdrt32sQvPhc-QD8q1b7P2gj5aPLPwNM9ev_p7s8Z5EiT4APgX35RRumAEvtStFjH7qz2w",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via eventbrite.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1507,30 +1387,6 @@
      }
     },
     {
-     "id": "google-VGhlIFNsaXBwZXJ5IENoaWNr",
-     "title": "The Slippery Chickens",
-     "start": "2026-12-28T00:00:00.000Z",
-     "end": "2026-12-28T01:00:00.000Z",
-     "allDay": false,
-     "location": "Great Notch Inn, Great Notch Inn, Woodland Park, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e486053938199103216e0/images/-Mi4uOZdxaz1-mUTP0b3bLytyHMq5kaC2cOPRcbJ7XY.jpg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-T3JnYW4gQ29uY2VydDogTyBH",
      "title": "Organ Concert: O God Our Help In Ages Past",
      "start": "2027-01-31T20:00:00.000Z",
@@ -1555,30 +1411,6 @@
      }
     },
     {
-     "id": "google-VGhlIFVnbHkgR2VvcmdlIFNo",
-     "title": "The Ugly George Show - 90's Rock and More",
-     "start": "2027-02-07T01:00:00.000Z",
-     "end": "2027-02-07T02:00:00.000Z",
-     "allDay": false,
-     "location": "The Grand Saloon, The Grand Saloon, Clifton, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "https://www.facebook.com/events/grand-saloon/the-ugly-george-show-90s-rock-and-more/1155646907056344/",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0Y6zrzIeB931hySSkBn8r7nBM6dRGZhkCkwqInYOc47JemPTfejtE3psH-6kiHaIoex9pTb0SVkhA6Ag",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via facebook.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-TWlub3IgU2l0dWF0aW9ufDE4",
      "title": "Minor Situation",
      "start": "2027-01-24T01:00:00.000Z",
@@ -1590,8 +1422,32 @@
      "lat": 41.0462,
      "lon": -74.3178,
      "description": "",
+     "url": "https://www.facebook.com/events/grand-saloon/minor-situation/4123205574649820/",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa2cS74ziB-dtfAj97hpT1hGHdmShAQKLQWMxl5I1zdzOQ_AFTWvbtRLEhsoHSozs_y5ppSOypl0wtvZs",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via facebook.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-VGhlIFVnbHkgR2VvcmdlIFNo",
+     "title": "The Ugly George Show - 90's Rock and More",
+     "start": "2027-02-07T01:00:00.000Z",
+     "end": "2027-02-07T02:00:00.000Z",
+     "allDay": false,
+     "location": "The Grand Saloon, The Grand Saloon, Clifton, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
      "url": "",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_EnsJEKTuqCxHXJlFXaMQrLOeFdv4DccEcMFBQ-G8NYBQTpESABh455qfcHgLgW8L0J55T-cHWJiaQZA",
+     "image": "https://serpapi.com/searches/6b338fcde85e6ed00f1aef27/images/_b3Zu1ZCXO2leoqddVIdSdD2eszLYlwv2XtV_2uiqxg.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1629,16 +1485,16 @@
     {
      "id": "google-TmV3IEplcnNleSBKYWNrYWxz",
      "title": "New Jersey Jackals",
-     "start": "2027-06-09T04:00:00.000Z",
-     "end": "2027-06-09T05:00:00.000Z",
-     "allDay": false,
+     "start": "2027-07-04T04:00:00.000Z",
+     "end": "2027-07-05T04:00:00.000Z",
+     "allDay": true,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Passaic",
      "county": "Passaic",
      "lat": 41.0462,
      "lon": -74.3178,
      "description": "",
-     "url": "https://seatgeek.com/new-jersey-jackals-tickets/baseball/2027-06-09-3-30-am/18695956?gclsrc={GOOGLE-ADS-CLICK-SOURCE}&refob=mta&ref_price=46.87",
+     "url": "https://seatgeek.com/new-jersey-jackals-tickets/baseball/2027-07-04-3-30-am/18695960?gclsrc={GOOGLE-ADS-CLICK-SOURCE}&refob=mta&ref_price=46.87",
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq836nnV_SgNL_yrIk2Ui2l5f6B_IBzcrw8rpH_dJJ9hBBbQyJp1jhaIAkC3uQnn6SUYjEc--zZcXd1O8",
      "family": false,
      "free": false,
@@ -1653,8 +1509,8 @@
     {
      "id": "google-V2FzaGluZ3RvbiBXaWxkIFRo",
      "title": "Washington Wild Things at New Jersey Jackals",
-     "start": "2027-07-25T04:00:00.000Z",
-     "end": "2027-07-25T05:00:00.000Z",
+     "start": "2027-07-24T23:59:00.000Z",
+     "end": "2027-07-25T00:59:00.000Z",
      "allDay": false,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Passaic",
@@ -1663,7 +1519,31 @@
      "lon": -74.3178,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "image": "https://serpapi.com/searches/6b338fcde85e6ed00f1aef27/images/XvV6LbiA2Dz8UQlGHO9ZiuXbBUiQY-OnRPUTR6ROFv0.jpg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-VHJpLUNpdHkgVmFsbGV5Q2F0",
+     "title": "Tri-City ValleyCats at New Jersey Jackals",
+     "start": "2027-09-01T23:59:00.000Z",
+     "end": "2027-09-02T00:59:00.000Z",
+     "allDay": false,
+     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338fcde85e6ed00f1aef27/images/XvV6LbiA2Dz8UQlGHO9ZivuIfdyJ72B4YHLczMt-LpY.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1677,8 +1557,8 @@
     {
      "id": "google-RG93biBFYXN0IEJpcmQgRGF3",
      "title": "Down East Bird Dawgs at New Jersey Jackals",
-     "start": "2027-08-14T23:59:00.000Z",
-     "end": "2027-08-15T00:59:00.000Z",
+     "start": "2027-06-20T23:59:00.000Z",
+     "end": "2027-06-21T00:59:00.000Z",
      "allDay": false,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Passaic",
@@ -1687,7 +1567,7 @@
      "lon": -74.3178,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXsZVnqJs0eBNZQytvVy0eormi8wqj2ndjJ6ZS5BqvjlMWPQm7FHoKmoe-JAfJe1OXvLloT-OQNkDFezs",
+     "image": "https://serpapi.com/searches/6b338fcde85e6ed00f1aef27/images/XvV6LbiA2Dz8UQlGHO9ZihayE6G7n57xh5iyXMCt5bo.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1699,11 +1579,11 @@
      }
     },
     {
-     "id": "google-TmV3IFlvcmsgQm91bGRlcnMg",
-     "title": "New York Boulders at New Jersey Jackals",
-     "start": "2027-05-11T17:00:00.000Z",
-     "end": "2027-05-11T18:00:00.000Z",
-     "allDay": false,
+     "id": "google-U3Vzc2V4IENvdW50eSBNaW5l",
+     "title": "Sussex County Miners at New Jersey Jackals",
+     "start": "2027-06-06T04:00:00.000Z",
+     "end": "2027-06-07T04:00:00.000Z",
+     "allDay": true,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Passaic",
      "county": "Passaic",
@@ -1711,7 +1591,7 @@
      "lon": -74.3178,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "image": "https://serpapi.com/searches/6b338fcde85e6ed00f1aef27/images/XvV6LbiA2Dz8UQlGHO9ZioLUGRg8pkiGfWxX9CBqH7E.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -1747,10 +1627,34 @@
      }
     },
     {
-     "id": "google-U3Vzc2V4IENvdW50eSBNaW5l",
-     "title": "Sussex County Miners at New Jersey Jackals",
-     "start": "2027-06-06T04:00:00.000Z",
-     "end": "2027-06-07T04:00:00.000Z",
+     "id": "google-TmV3IFlvcmsgQm91bGRlcnMg",
+     "title": "New York Boulders at New Jersey Jackals",
+     "start": "2027-05-11T17:00:00.000Z",
+     "end": "2027-05-11T18:00:00.000Z",
+     "allDay": false,
+     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-RXZhbnN2aWxsZSBPdHRlcnMg",
+     "title": "Evansville Otters at New Jersey Jackals",
+     "start": "2027-06-16T04:00:00.000Z",
+     "end": "2027-06-17T04:00:00.000Z",
      "allDay": true,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Passaic",
@@ -1765,78 +1669,6 @@
      "source": {
       "id": "google",
       "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-VHJpLUNpdHkgVmFsbGV5Q2F0",
-     "title": "Tri-City ValleyCats at New Jersey Jackals",
-     "start": "2027-05-27T23:59:00.000Z",
-     "end": "2027-05-28T00:59:00.000Z",
-     "allDay": false,
-     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkkM1CSEJ30MR2ZKBrlXeszTqBRQxUE0Q92x0hxbHIUcaYw4AGS0WR-l5QchY2PRj8tg85zrxx2SORFkw",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-RXZhbnN2aWxsZSBPdHRlcnMg",
-     "title": "Evansville Otters at New Jersey Jackals",
-     "start": "2027-06-17T23:59:00.000Z",
-     "end": "2027-06-18T00:59:00.000Z",
-     "allDay": false,
-     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-UGF0ZXJzb24gR3JlYXQgRmFs",
-     "title": "Paterson Great Falls 5k Race",
-     "start": "2027-09-05T12:30:00.000Z",
-     "end": "2027-09-05T13:30:00.000Z",
-     "allDay": false,
-     "location": "Paterson Museum, Paterson Museum, Paterson, NJ",
-     "town": "Passaic",
-     "county": "Passaic",
-     "lat": 41.0462,
-     "lon": -74.3178,
-     "description": "",
-     "url": "https://runsignup.com/Race/NJ/Paterson/PatersonGreatFallsNationalHistoricalPark5kRace",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7mvPX4ujzvNiaeS4czWht6p6uFG89geF8HxGssD1blhaqb8C6LkSoFBZOZrY--4xMFvNESocU3z4oG0",
-     "family": true,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via runsignup.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1891,6 +1723,30 @@
      }
     },
     {
+     "id": "google-UGFzc2FpYyBDb3VudHkgQ29t",
+     "title": "Passaic County Community College vs Rowan College of South Jersey-Gloucester Campus",
+     "start": "2027-01-30T17:00:00.000Z",
+     "end": "2027-01-30T18:00:00.000Z",
+     "allDay": false,
+     "location": "Passaic County Community College, Passaic County Community College, Paterson, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyKX8bKxm4q8kB_Y2cCY7g5TY1ozNFQlMn1Llm80RsyKq-XyVHHJ-n5H7PEP0XvMtbAkXiH5qGypz71hE",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-TGl0dGVyIHZzIEFyY2hhZW9s",
      "title": "Litter vs Archaeology",
      "start": "2027-03-03T15:00:00.000Z",
@@ -1902,13 +1758,13 @@
      "lat": 41.0462,
      "lon": -74.3178,
      "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_YuY4fq6_7Y5QbCpGN94wmHpcPWuJf4OdPMkBiUvFJ3ZLC0YdoA8_-Fkva-uG02F0KmubE7G5xouRk80",
+     "url": "https://www.facebook.com/events/paterson-museum-2-market-street-paterson-nj-07501-us/litter-vs-archaeology/1700818008282521/",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSapEu-DItGxCbKp_gt09iRcImIoNXeyX5VXkD_jowF7Yuq086hOF3aKpoVYdCb_iiI878IQ6UA9Em25o",
      "family": true,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google",
+      "name": "Found on Google (via facebook.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -1937,11 +1793,35 @@
       "type": "google",
       "page": ""
      }
+    },
+    {
+     "id": "google-UGF0ZXJzb24gR3JlYXQgRmFs",
+     "title": "Paterson Great Falls 5k Race",
+     "start": "2027-09-05T12:30:00.000Z",
+     "end": "2027-09-05T13:30:00.000Z",
+     "allDay": false,
+     "location": "Paterson Museum, Paterson Museum, Paterson, NJ",
+     "town": "Passaic",
+     "county": "Passaic",
+     "lat": 41.0462,
+     "lon": -74.3178,
+     "description": "",
+     "url": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCWuJHCIWqVAFa3XxGxznoyFSWGSqAf5QLKPhofkH4zaHH0Ttsfw_Bw95Kava2FwSyJQvnKaB7IfFdEw",
+     "family": true,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
     }
    ]
   },
   "Hackensack, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-Tm9vbiBZZWFyJ3MgRXZlIFJh",
@@ -1980,56 +1860,8 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/wO6ugmSFOM6h7Wbu52gh3U2Wd7UridRDcoWGIiMCgBA.jpg",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/-xf2UzsCcDvcPazBqETV7X21AY1ds_zJXH6EMDDFbBo.jpg",
      "family": true,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-U2ltcGx5IFNvY2lhbCBEYW5j",
-     "title": "Simply Social Dance",
-     "start": "2027-01-11T22:30:00.000Z",
-     "end": "2027-01-11T23:30:00.000Z",
-     "allDay": false,
-     "location": "Center for Modern Dance Education, Center for Modern Dance Education, Hackensack, NJ",
-     "town": "Hackensack",
-     "county": "Bergen",
-     "lat": 40.8871,
-     "lon": -74.0411,
-     "description": "",
-     "url": "https://cmde.org/event/simply-social-dance-2/2027-01-11/",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQquZkCc8Lid52VANKhhxViYivysS16_Wlul8LAK3K-UiSvu7sWwVtqryt-T1Czs6yGwQCjGhrWAHLakiA",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via cmde.org)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-RGFuY2luZyBXb3JrIE91dHwx",
-     "title": "Dancing Work Out",
-     "start": "2026-12-28T14:30:00.000Z",
-     "end": "2026-12-28T15:30:00.000Z",
-     "allDay": false,
-     "location": "Center for Modern Dance Education, Center for Modern Dance Education, Hackensack, NJ",
-     "town": "Hackensack",
-     "county": "Bergen",
-     "lat": 40.8871,
-     "lon": -74.0411,
-     "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/GNTonnk0fzWGw7c5vERmyFoDMIxeZZAv5I4Wh6gEnMw.jpg",
-     "family": false,
      "free": false,
      "source": {
       "id": "google",
@@ -2051,13 +1883,13 @@
      "lat": 40.8871,
      "lon": -74.0411,
      "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/yqBbJeYJJz9Us6CSVB8M00gKXOqBvXklWX7uswJPPXU.jpg",
+     "url": "https://cmde.org/event/multi-generational-african-dance-2/2027-01-03/",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFbh0xx18bxB739EXWkLrXk-vpvzSKuthq3h3Ny2LnrMkLXoDz7O-0-Xw4Q2c4epG55XlCOzyNK60H78A",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google",
+      "name": "Found on Google (via cmde.org)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -2076,7 +1908,55 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/pHGaV7A24AKLi0K0vHae5F2X_lPtp0EVUAqgLCPDR0I.jpg",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/g3Z0-lX7WssgvQOTSIUGqxm6VQ-7M5i_kJJJVJ5wKGw.jpg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-U2ltcGx5IFNvY2lhbCBEYW5j",
+     "title": "Simply Social Dance",
+     "start": "2027-01-11T22:30:00.000Z",
+     "end": "2027-01-11T23:30:00.000Z",
+     "allDay": false,
+     "location": "Center for Modern Dance Education, Center for Modern Dance Education, Hackensack, NJ",
+     "town": "Hackensack",
+     "county": "Bergen",
+     "lat": 40.8871,
+     "lon": -74.0411,
+     "description": "",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/giHyQiGvZk6jqdrrs64jvMMrPhS9PDXCnywPlGzmkVE.jpg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-RGFuY2luZyBXb3JrIE91dHwx",
+     "title": "Dancing Work Out",
+     "start": "2027-01-04T14:30:00.000Z",
+     "end": "2027-01-04T15:30:00.000Z",
+     "allDay": false,
+     "location": "Center for Modern Dance Education, Center for Modern Dance Education, Hackensack, NJ",
+     "town": "Hackensack",
+     "county": "Bergen",
+     "lat": 40.8871,
+     "lon": -74.0411,
+     "description": "",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/msjmD7GRJ_v5QejPEK0hYnw28zob18yWULvbUYJ2L6Q.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2100,7 +1980,7 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/4gWg2SyJ5yjeir1JWIczXG7F-6izlanazcdQBktFSow.jpg",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/jZdkQ4Xh3IumQ3_T_p-Wbp44Uh088dPPs5sgeaFKYe8.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2136,30 +2016,6 @@
      }
     },
     {
-     "id": "google-V29tZW4ncyBEYW5jZSAmIEV4",
-     "title": "Women's Dance & Exercise Class",
-     "start": "2026-12-26T15:00:00.000Z",
-     "end": "2026-12-26T16:00:00.000Z",
-     "allDay": false,
-     "location": "Center for Modern Dance Education, Center for Modern Dance Education, Hackensack, NJ",
-     "town": "Hackensack",
-     "county": "Bergen",
-     "lat": 40.8871,
-     "lon": -74.0411,
-     "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/wO6ugmSFOM6h7Wbu52gh3adGTnF5MlGbxnFb6fFsr6w.jpg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-TWluZGZ1bCBNb3ZlbWVudHwx",
      "title": "Mindful Movement",
      "start": "2027-05-01T14:00:00.000Z",
@@ -2172,7 +2028,7 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/wO6ugmSFOM6h7Wbu52gh3Q7YM5YJcGw79iFKfblaTZk.jpg",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/-xf2UzsCcDvcPazBqETV7XMLHZg0PQKkYyzAuNTOdcA.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2196,7 +2052,7 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e4870aaf72deccf1b2966/images/wO6ugmSFOM6h7Wbu52gh3cIsmYC8AN5X5xke8j9UcF4.jpg",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/-xf2UzsCcDvcPazBqETV7aFlWLabzKDycwKl5RNDuvQ.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2220,36 +2076,12 @@
      "lon": -74.0411,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa85M2BqtKxIX2K-bIbwoHEwJK5WsJ0D8fb_DbYAWpMwv100xkpREdHOLtz4Z307ySPUO4MgO7GoWrDGQ",
+     "image": "https://serpapi.com/searches/6b338fcfa02ca96524ddeabc/images/-xf2UzsCcDvcPazBqETV7VqKGOebM3SGEQ-cOiQBiQg.jpg",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
       "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-V29ybGQgQXplcmJhaWphbmlz",
-     "title": "World Azerbaijanis Solidarity Day & New Year Celebration",
-     "start": "2026-12-26T21:30:00.000Z",
-     "end": "2026-12-26T22:30:00.000Z",
-     "allDay": false,
-     "location": "VFW Post 4591, VFW Post 4591, Hasbrouck Heights, NJ",
-     "town": "Hackensack",
-     "county": "Bergen",
-     "lat": 40.8871,
-     "lon": -74.0411,
-     "description": "",
-     "url": "https://www.facebook.com/events/hasbrouck-heights-vfw-post-4591/world-azerbaijanis-solidarity-day-new-year-celebration/1561744082428869/",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXFpR4XoXTk1a-TCzDuefWqb4DXf00DnSRCfI1aQLrvAYg4YbHx5NhaUvu5Rxlp6Eq2Qj4ylwEmtAZC6o",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via facebook.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -2383,7 +2215,7 @@
    ]
   },
   "Paterson, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-UE1QIERheSBvZiBKYXp6fDE4",
@@ -2412,8 +2244,8 @@
     {
      "id": "google-TWVldCBmb3IgY29mZmVlfDE3",
      "title": "Meet for coffee",
-     "start": "2026-12-27T18:00:00.000Z",
-     "end": "2026-12-27T19:00:00.000Z",
+     "start": "2027-01-03T18:00:00.000Z",
+     "end": "2027-01-03T19:00:00.000Z",
      "allDay": false,
      "location": "Taskin Bakery, Taskin Bakery, Paterson, NJ",
      "town": "Paterson",
@@ -2421,8 +2253,8 @@
      "lat": 40.9168,
      "lon": -74.1718,
      "description": "",
-     "url": "https://www.facebook.com/Silvia.lituma.Realtor/posts/turkish-coffee-at-taskin-bakery-paterson-nj-brewed-the-traditional-way-in-a-copp/824598263686954/",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVEDiTz2SOq73vJAmgx6zGtX3kjSeVeM1TnDSqi2wizQyXYNz9Kqtp8qrrl_maIiUMkSLxs3M6kQktKrg",
+     "url": "https://www.facebook.com/TaskinBakery/mentions/",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN-PZ8sQcrOvobKQmzY7DnOqaWWXBCp4yXSkSjzNl5U4qkoqVf3_gL1zT-bPIYfDGN5daRv4QZg3xs1UM",
      "family": false,
      "free": false,
      "source": {
@@ -2518,7 +2350,7 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e489e6d1a18e3302b0226/images/AsXs-9K-Lh-51WwLa6V0TiVIfN7j1vgMKndf9iJ8bMc.jpg",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/r-fvRxnZo6bny-t6yAUMOwJbSbe8AuMM_08YzPGDpHE.jpg",
      "family": true,
      "free": false,
      "source": {
@@ -2554,30 +2386,6 @@
      }
     },
     {
-     "id": "google-V2FzaGluZ3RvbiBXaWxkIFRo",
-     "title": "Washington Wild Things at New Jersey Jackals",
-     "start": "2027-07-25T04:00:00.000Z",
-     "end": "2027-07-25T05:00:00.000Z",
-     "allDay": false,
-     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
-     "town": "Paterson",
-     "county": "Passaic",
-     "lat": 40.9168,
-     "lon": -74.1718,
-     "description": "",
-     "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-RXZhbnN2aWxsZSBPdHRlcnMg",
      "title": "Evansville Otters at New Jersey Jackals",
      "start": "2027-06-18T03:59:00.000Z",
@@ -2590,7 +2398,7 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsb--7vo1R6Y94fX7RaUW7oRzWbtqLzINeu-zt-a9Xi86E2UJ-hzW3j3bRW4Fdn2fVdtui-t2IIwwecyw",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/rCUt9-mjlE9SRw2sjupzBhRzsOP2sTn3dSTUmf4d2Vg.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2602,10 +2410,10 @@
      }
     },
     {
-     "id": "google-VHJpLUNpdHkgVmFsbGV5Q2F0",
-     "title": "Tri-City ValleyCats at New Jersey Jackals",
-     "start": "2027-09-01T23:59:00.000Z",
-     "end": "2027-09-02T00:59:00.000Z",
+     "id": "google-V2FzaGluZ3RvbiBXaWxkIFRo",
+     "title": "Washington Wild Things at New Jersey Jackals",
+     "start": "2027-07-25T04:00:00.000Z",
+     "end": "2027-07-25T05:00:00.000Z",
      "allDay": false,
      "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
      "town": "Paterson",
@@ -2614,7 +2422,7 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/2z85bx2z8eRjwGhsRs6zlak32ixXvzrpL7GIokim_mI.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2638,7 +2446,7 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsb--7vo1R6Y94fX7RaUW7oRzWbtqLzINeu-zt-a9Xi86E2UJ-hzW3j3bRW4Fdn2fVdtui-t2IIwwecyw",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/M6JMQ3XT--H0IOebGym0JA0980HmnBCtPYryKqIm9EI.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2662,7 +2470,31 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/GvtLauxWlbPsEurm-Ff5A2yMr36du12uni9a1L-PahY.jpg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-VHJpLUNpdHkgVmFsbGV5Q2F0",
+     "title": "Tri-City ValleyCats at New Jersey Jackals",
+     "start": "2027-09-01T23:59:00.000Z",
+     "end": "2027-09-02T00:59:00.000Z",
+     "allDay": false,
+     "location": "Hinchliffe Stadium, Hinchliffe Stadium, Paterson, NJ",
+     "town": "Paterson",
+     "county": "Passaic",
+     "lat": 40.9168,
+     "lon": -74.1718,
+     "description": "",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/GvtLauxWlbPsEurm-Ff5A6cXnrtl3avLpD9-WJ0subw.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2686,7 +2518,7 @@
      "lon": -74.1718,
      "description": "",
      "url": "",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5EoX-8yxUvIk5ZGCauMHuhYKuTGmzb54QLYOotj3MAO2ASy_ZdhU8jhC0coqg_X_hl6kzGXvFDDFYRAY",
+     "image": "https://serpapi.com/searches/6b338ff077e19d776b193a0e/images/GvtLauxWlbPsEurm-Ff5A9kfvA0djY2-0g93ukzHcUw.jpg",
      "family": false,
      "free": false,
      "source": {
@@ -2757,13 +2589,13 @@
      "lat": 40.9168,
      "lon": -74.1718,
      "description": "",
-     "url": "https://seatgeek.com/max-creek-tickets/wayne-new-jersey-shea-center-for-performing-arts-2026-12-31-8-pm/concert/18921338?gclsrc={GOOGLE-ADS-CLICK-SOURCE}&refob=mta&ref_price=64.64",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZR5RsJtvFHZlBOdaqnsbtPiZK26s3x1WhSK2tHXRCXi5-4mxZ2Jsi8Nc_8PF9t-l1kvNQyKSsuCb7eFs",
+     "url": "https://www.vividseats.com/max-creek-tickets-wayne-shea-center-for-performing-arts-12-31-2026/production/7809921?utm_content={GOOGLE-ADS-CLICK-SOURCE}&utm_medium=google-events-feed",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIcSZWHBAqYWZG0JGKKKmIkn04sH99FIUb3O75Pu1waehi9m104REaSVdfq79n_NS3FQ9XCbxgzVWE9Tw",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google (via seatgeek.com)",
+      "name": "Found on Google (via vividseats.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -2890,6 +2722,30 @@
      }
     },
     {
+     "id": "google-TmV3IFllYXIncyBFdmUgQ2Vs",
+     "title": "New Year's Eve Celebration",
+     "start": "2027-01-01T01:00:00.000Z",
+     "end": "2027-01-01T02:00:00.000Z",
+     "allDay": false,
+     "location": "Rose Restaurant, Rose Restaurant, Ridgewood, NJ",
+     "town": "Paterson",
+     "county": "Passaic",
+     "lat": 40.9168,
+     "lon": -74.1718,
+     "description": "",
+     "url": "https://rose-restaurant.com/",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVXRp4qV1ZtE3T1hTic08KOvivIx5j8zL0YZKE4vgOom_cl9vbC9xNOKhJ4jtuko5EjGSos0ZUbaMF8m0",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google (via rose-restaurant.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
      "id": "google-S2VhbiBDb3VnYXJzIGF0IFdp",
      "title": "Kean Cougars at William Paterson Pioneers Men's Basketball",
      "start": "2027-01-30T20:00:00.000Z",
@@ -2964,7 +2820,7 @@
    ]
   },
   "Linden, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-Tm9vbiBZZWFy4oCZcyBFdmUg",
@@ -3027,7 +2883,7 @@
      "lon": -74.2446,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e48a3b2707d7d60323703/images/efoyUGRUYel7-xtkoPcvLYcs150U9LYyRhGqw_KWnb8.jpg",
+     "image": "https://serpapi.com/searches/6b338ff3de20ee6f411fb4ab/images/XQ9ytWjM4bs42h2HsMiLCOwc2dwjK88dsq8EQL_5PO0.jpg",
      "family": false,
      "free": true,
      "source": {
@@ -3051,7 +2907,7 @@
      "lon": -74.2446,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e48a3b2707d7d60323703/images/Rxg6Sxj16-yE4Y-DrKkISurKZLk8RLAxs9XCuIdCfKQ.jpg",
+     "image": "https://serpapi.com/searches/6b338ff3de20ee6f411fb4ab/images/_7Zyw5n0ru9Qkwsow-LxfIPeE0y5x94xf5EE2RIKHhE.jpg",
      "family": false,
      "free": true,
      "source": {
@@ -3075,7 +2931,7 @@
      "lon": -74.2446,
      "description": "",
      "url": "",
-     "image": "https://serpapi.com/searches/6b2e48a3b2707d7d60323703/images/z_f_plBcTF71X0EJp1NsQM2smqVSjmW0pevJueEgwJ4.jpg",
+     "image": "https://serpapi.com/searches/6b338ff3de20ee6f411fb4ab/images/9WVC1cN2qOkS5PfGW97Dfp3mRj_qB6ernMEkZGONVzk.jpg",
      "family": false,
      "free": true,
      "source": {
@@ -3113,7 +2969,7 @@
    ]
   },
   "Elizabeth, NJ": {
-   "searched": "2026-12-25T10:41:12.415Z",
+   "searched": "2026-12-29T10:46:56.163Z",
    "events": [
     {
      "id": "google-TmV3IFllYXIncyBFdmUgRGlu",
@@ -3134,30 +2990,6 @@
      "source": {
       "id": "google",
       "name": "Found on Google (via eventbrite.com)",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
-     "id": "google-MjRLIFNVTkRBWVN8MTc5ODM5",
-     "title": "24K SUNDAYS",
-     "start": "2026-12-27T17:00:00.000Z",
-     "end": "2026-12-27T18:00:00.000Z",
-     "allDay": false,
-     "location": "24K Restaurant and Lounge, 24K Restaurant and Lounge, Elizabeth, NJ",
-     "town": "Elizabeth",
-     "county": "Union",
-     "lat": 40.664,
-     "lon": -74.2107,
-     "description": "",
-     "url": "https://events.musicofourdesire.com/event/8ooj-24k-sundays-event-new-york-city-united-states",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQwz0tV5GbOLrPIJKw2XtVBhCo_pImxsx0HeY6N3bOLNoP3Gi-t5h9abOJhcCI1Iv7eUxFa8fMc3rYNTc",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google (via musicofourdesire.com)",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -3188,30 +3020,6 @@
      }
     },
     {
-     "id": "google-TWl4b2xvZ3kgQ2xhc3Mgwrcg",
-     "title": "Mixology Class · Brunch Party",
-     "start": "2027-01-16T18:00:00.000Z",
-     "end": "2027-01-16T19:00:00.000Z",
-     "allDay": false,
-     "location": "El Nacho’s Cantina Mexican Restaurant and Bar, El Nacho’s Cantina Mexican Restaurant and Bar, Elizabeth, NJ",
-     "town": "Elizabeth",
-     "county": "Union",
-     "lat": 40.664,
-     "lon": -74.2107,
-     "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e48a71ea4e95a2136a14c/images/-PuAZPQwLgvh0jQL9lplmpTLX92_0NfbVV720n-LkzU.jpg",
-     "family": false,
-     "free": false,
-     "source": {
-      "id": "google",
-      "name": "Found on Google",
-      "kind": "found",
-      "type": "google",
-      "page": ""
-     }
-    },
-    {
      "id": "google-TVlSRVBVQkxJQzE4MDR8MTc5",
      "title": "MYREPUBLIC1804",
      "start": "2027-01-02T01:00:00.000Z",
@@ -3230,6 +3038,30 @@
      "source": {
       "id": "google",
       "name": "Found on Google (via eventbrite.com)",
+      "kind": "found",
+      "type": "google",
+      "page": ""
+     }
+    },
+    {
+     "id": "google-TWl4b2xvZ3kgQ2xhc3Mgwrcg",
+     "title": "Mixology Class · Brunch Party",
+     "start": "2027-01-16T18:00:00.000Z",
+     "end": "2027-01-16T19:00:00.000Z",
+     "allDay": false,
+     "location": "El Nacho’s Cantina Mexican Restaurant and Bar, El Nacho’s Cantina Mexican Restaurant and Bar, Elizabeth, NJ",
+     "town": "Elizabeth",
+     "county": "Union",
+     "lat": 40.664,
+     "lon": -74.2107,
+     "description": "",
+     "url": "",
+     "image": "https://serpapi.com/searches/6b338ff75e3c5c3848b59878/images/fkUNscZOg4TjPGdPKEzESgGy6WyYzFpFRsIFj56A0g4.jpg",
+     "family": false,
+     "free": false,
+     "source": {
+      "id": "google",
+      "name": "Found on Google",
       "kind": "found",
       "type": "google",
       "page": ""
@@ -3343,13 +3175,13 @@
      "lat": 40.664,
      "lon": -74.2107,
      "description": "",
-     "url": "",
-     "image": "https://serpapi.com/searches/6b2e48a71ea4e95a2136a14c/images/CYVuMM_egWQs4O0Y-4u0O2oGPm4mImxn071m0lPmGQo.jpg",
+     "url": "https://oazis.app/evenements/24k-sundays-elizabeth-2027-01-17",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfNieMvghJaG1yGJDJDb_RqwY1FmH8MBCJVu7H5zgsRlBqZy1gnYkUmAqjRrJLy7OLebQzPna_VQYipuA",
      "family": false,
      "free": false,
      "source": {
       "id": "google",
-      "name": "Found on Google",
+      "name": "Found on Google (via oazis.app)",
       "kind": "found",
       "type": "google",
       "page": ""
